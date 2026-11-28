@@ -540,24 +540,6 @@
         "전국"
       ],
       "addedAt": "2026-11-27"
-    },
-    {
-      "id": "yeosu-marine-science",
-      "org": "국립여수해양기상과학관",
-      "title": "2026 하반기 관람객 만족도 조사",
-      "prize": "스타벅스 기프티콘",
-      "winners": 50,
-      "category": "커피",
-      "region": "전국 (과학관 관람객)",
-      "areas": [
-        "전국"
-      ],
-      "addedAt": "2026-11-28",
-      "minutes": null,
-      "deadline": "2026-12-20",
-      "announce": "2026-12-24",
-      "url": "https://science.kma.go.kr/yeosu/board/notice?viewMode=view&idx=198",
-      "sourceNote": "과학관 공식 공지 (기념품은 현장 수령)"
     }
   ],
   "updatedAt": "2026-11-28"
