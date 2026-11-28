@@ -12,7 +12,10 @@
       "sourceNote": "북구보건소 공식 안내",
       "title": "2027년 건강증진사업 요구도 설문조사",
       "url": "https://bukgu.gwangju.kr/board.es?mid=a60401000000&bid=0060&act=view&list_no=2762",
-      "winners": 1000
+      "winners": 1000,
+      "areas": [
+        "광주"
+      ]
     },
     {
       "announce": "2026-12-18",
@@ -26,7 +29,10 @@
       "sourceNote": "경기도청 공식 안내 (23문항)",
       "title": "경기도뉴스포털 만족도 조사",
       "url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=838&bIdx=276274137&menuId=1534",
-      "winners": 400
+      "winners": 400,
+      "areas": [
+        "전국"
+      ]
     },
     {
       "announce": "2026-12-14",
@@ -40,7 +46,10 @@
       "sourceNote": "국립중앙도서관 공식 설문 페이지",
       "title": "누리집·자료검색 서비스 만족도 설문",
       "url": "https://www.nl.go.kr/NL/contents/N41000000000.do?schM=surveyreg&svIdx=44",
-      "winners": 100
+      "winners": 100,
+      "areas": [
+        "전국"
+      ]
     },
     {
       "announce": "2026-12-11",
@@ -54,7 +63,10 @@
       "sourceNote": "2026-11-26 직접 확인·참여 완료된 설문",
       "title": "홈페이지 만족도 조사",
       "url": null,
-      "winners": 100
+      "winners": 100,
+      "areas": [
+        "전국"
+      ]
     },
     {
       "announce": null,
@@ -68,7 +80,10 @@
       "sourceNote": "영상물등급위원회 공식 공지 원문 확인 (2026-11-28)",
       "title": "2026년 홈페이지 서비스 이용 만족도 조사",
       "url": "https://kmrb.or.kr/main/na/ntt/selectNttInfo.do?bbsId=1008&mi=1110&nttSn=99796",
-      "winners": null
+      "winners": null,
+      "areas": [
+        "전국"
+      ]
     },
     {
       "announce": "2026-12-08",
@@ -82,7 +97,10 @@
       "sourceNote": "용인청년포털 공식 공지",
       "title": "2026 용인청년LAB 설문조사 이벤트",
       "url": "https://youth.yongin.go.kr/web/main/bbs/lab_notice/2763?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=lab_notice&baNotice=false&baOpenDay=false&baUse=true",
-      "winners": 100
+      "winners": 100,
+      "areas": [
+        "전국"
+      ]
     },
     {
       "announce": null,
@@ -96,7 +114,11 @@
       "sourceNote": "전남광주통합특별시 공식 이벤트 (가입 시 자동 응모)",
       "title": "시민정책참여단 신규 가입 이벤트",
       "url": "https://gwangjuon.gwangju.go.kr/boardView.do?pageId=gwangjuon12&boardId=BD_EVENT&seq=80",
-      "winners": 500
+      "winners": 500,
+      "areas": [
+        "전남",
+        "광주"
+      ]
     },
     {
       "announce": "2026-12-07",
@@ -110,7 +132,10 @@
       "sourceNote": "서울광역청년센터 공식 안내",
       "title": "정보퐁퐁 만족도 조사 이벤트",
       "url": "https://www.smyc.kr/program/?bmode=view&idx=175384307",
-      "winners": 700
+      "winners": 700,
+      "areas": [
+        "전국"
+      ]
     },
     {
       "announce": "2026-12-18",
@@ -124,21 +149,10 @@
       "sourceNote": "수원시립미술관 공식 SNS·홈페이지 게시 (폼 링크 확인 중)",
       "title": "2026 하반기 홈페이지 만족도 조사",
       "url": null,
-      "winners": 20
-    },
-    {
-      "announce": "2026-12-24",
-      "category": "커피",
-      "deadline": "2026-12-20",
-      "id": "yeosu-marine-science",
-      "minutes": null,
-      "org": "국립여수해양기상과학관",
-      "prize": "스타벅스 기프티콘",
-      "region": "전국 (과학관 관람객)",
-      "sourceNote": "과학관 공식 공지 (기념품은 현장 수령)",
-      "title": "2026 하반기 관람객 만족도 조사",
-      "url": "https://science.kma.go.kr/yeosu/board/notice?viewMode=view&idx=198",
-      "winners": 50
+      "winners": 20,
+      "areas": [
+        "전국"
+      ]
     },
     {
       "announce": "2026-12-09",
@@ -152,7 +166,10 @@
       "sourceNote": "강원특별자치도 공식 SNS 게시 (폼 링크 확인 중)",
       "title": "공식 SNS 만족도 설문조사 이벤트",
       "url": null,
-      "winners": 70
+      "winners": 70,
+      "areas": [
+        "전국"
+      ]
     },
     {
       "announce": "2026-12-24",
@@ -166,7 +183,10 @@
       "sourceNote": "울산 남구청 공식 새소식",
       "title": "구민이 직접 뽑는 2026 구정베스트 5",
       "url": "https://www.ulsannamgu.go.kr/cop/bbs/selectBoardArticle.do?bbsId=namguNews&nttId=539746",
-      "winners": 200
+      "winners": 200,
+      "areas": [
+        "전국"
+      ]
     },
     {
       "announce": "2026-12-14",
@@ -180,7 +200,10 @@
       "sourceNote": "보건복지부 국민참여이벤트 공식 안내",
       "title": "SNS 만족도 조사 이벤트",
       "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&tag=&act=view&list_no=380669",
-      "winners": 50
+      "winners": 50,
+      "areas": [
+        "전국"
+      ]
     },
     {
       "announce": "2026-12-16",
@@ -194,7 +217,10 @@
       "sourceNote": "질병관리청 공식 공지",
       "title": "국민 제안 캠페인 건강 궁금증 톡(Talk) 이벤트",
       "url": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/notice/noticeView.do?notice_sn=281",
-      "winners": 50
+      "winners": 50,
+      "areas": [
+        "전국"
+      ]
     },
     {
       "announce": "2026-12-11",
@@ -208,7 +234,10 @@
       "sourceNote": "강원문화재단 공식 홈페이지",
       "title": "2026 고객만족도조사",
       "url": "https://www.gwcf.or.kr/ko",
-      "winners": 100
+      "winners": 100,
+      "areas": [
+        "강원"
+      ]
     },
     {
       "announce": null,
@@ -222,7 +251,10 @@
       "sourceNote": "중원도서관 공식 안내",
       "title": "2026 스마트도서관 이용 만족도 조사",
       "url": "https://www.snlib.go.kr/jw/menu/11008/bbs/20001/bbsPostDetail.do?currentPageNo=1&manageCd=MJ&postIdx=211389&siteCd=jw",
-      "winners": 3
+      "winners": 3,
+      "areas": [
+        "경기"
+      ]
     },
     {
       "announce": "2026-12-04",
@@ -236,7 +268,10 @@
       "sourceNote": "국립중앙도서관 공식 공지",
       "title": "연구정보서비스 이용만족도 설문 조사",
       "url": "https://nl.go.kr/rink/contents/R10400000000.do?schM=view&id=60010",
-      "winners": 50
+      "winners": 50,
+      "areas": [
+        "전국"
+      ]
     },
     {
       "announce": null,
@@ -250,7 +285,10 @@
       "sourceNote": "옥천군 문화관광 공식 SNS 게시 (선착순 200명·폼 링크 확인 중)",
       "title": "관광 브랜드 개발 의견수집 설문",
       "url": null,
-      "winners": 200
+      "winners": 200,
+      "areas": [
+        "전국"
+      ]
     },
     {
       "announce": null,
@@ -264,7 +302,10 @@
       "sourceNote": "한국한의학연구원 공식 SNS 게시 (폼 링크 확인 중)",
       "title": "SNS 만족도 조사",
       "url": null,
-      "winners": 100
+      "winners": 100,
+      "areas": [
+        "전국"
+      ]
     },
     {
       "announce": "2026-12-11",
@@ -278,7 +319,10 @@
       "sourceNote": "강서구청 공식 SNS 게시 (폼 링크 확인 중)",
       "title": "2026 SNS 만족도 조사 이벤트",
       "url": null,
-      "winners": 170
+      "winners": 170,
+      "areas": [
+        "전국"
+      ]
     },
     {
       "announce": null,
@@ -292,7 +336,10 @@
       "sourceNote": "서울특별시 공식 뉴스 (news.seoul.go.kr)",
       "title": "서울온 만족도 조사",
       "url": "https://news.seoul.go.kr/gov/archives/582085",
-      "winners": 1500
+      "winners": 1500,
+      "areas": [
+        "전국"
+      ]
     },
     {
       "announce": "2026-12-07",
@@ -306,7 +353,10 @@
       "sourceNote": "국민건강보험공단 공식 안내",
       "title": "건강모아 서비스 만족도 조사 이벤트",
       "url": "https://www.nhis.or.kr/nhis/etc/20261105_event_pop01.do",
-      "winners": 250
+      "winners": 250,
+      "areas": [
+        "전국"
+      ]
     },
     {
       "announce": null,
@@ -320,7 +370,10 @@
       "sourceNote": "광명시청소년재단 공식 공지",
       "title": "2026년 동아리 활동 인식 및 수요조사",
       "url": "https://gmyouth.or.kr/nareum/selectBbsNttView.do?key=1247&bbsNo=35&nttNo=10700",
-      "winners": 100
+      "winners": 100,
+      "areas": [
+        "경기"
+      ]
     },
     {
       "announce": null,
@@ -334,7 +387,10 @@
       "sourceNote": "행정안전부 공식 SNS 게시 (폼 링크 확인 중)",
       "title": "착한가격업소·홈페이지 이용자 만족도 설문조사",
       "url": null,
-      "winners": 100
+      "winners": 100,
+      "areas": [
+        "전국"
+      ]
     },
     {
       "announce": null,
@@ -348,7 +404,10 @@
       "sourceNote": "행정안전부 공식 SNS 게시 (폼 링크 확인 중)",
       "title": "행정안전부 홈페이지 만족도 조사",
       "url": null,
-      "winners": 200
+      "winners": 200,
+      "areas": [
+        "전국"
+      ]
     },
     {
       "announce": "2026-12-09",
@@ -362,7 +421,10 @@
       "sourceNote": "남양주시 공식 SNS 게시 (폼 링크 확인 중)",
       "title": "시민이 고른 남양주 10대 키워드 (2026 연말 정산 이벤트)",
       "url": null,
-      "winners": 40
+      "winners": 40,
+      "areas": [
+        "전국"
+      ]
     },
     {
       "announce": "2026-12-07",
@@ -376,7 +438,10 @@
       "sourceNote": "의정부시 공식 SNS 게시 (폼 링크 확인 중)",
       "title": "2026 SNS 채널 만족도 조사",
       "url": null,
-      "winners": 20
+      "winners": 20,
+      "areas": [
+        "경기"
+      ]
     },
     {
       "announce": "2026-12-03",
@@ -390,7 +455,10 @@
       "sourceNote": "속초시 공식 안내 (연합뉴스 2026-11-23 보도에서 네이버폼 확인)",
       "title": "2026 속초시 10대 뉴스 시민 투표",
       "url": "https://form.naver.com/response/BSPAnQOEuII",
-      "winners": 100
+      "winners": 100,
+      "areas": [
+        "전국"
+      ]
     },
     {
       "announce": null,
@@ -404,7 +472,10 @@
       "sourceNote": "국립제주박물관 공식 SNS 게시 (폼 링크 확인 중)",
       "title": "관람객 만족도 조사 이벤트",
       "url": null,
-      "winners": 20
+      "winners": 20,
+      "areas": [
+        "제주"
+      ]
     },
     {
       "announce": "2026-12-08",
@@ -418,7 +489,10 @@
       "sourceNote": "제주관광공사 공식 SNS 게시 (폼 링크 확인 중)",
       "title": "2026 VISIT JEJU SNS 콘텐츠 만족도 설문조사",
       "url": null,
-      "winners": 15
+      "winners": 15,
+      "areas": [
+        "전국"
+      ]
     },
     {
       "announce": null,
@@ -432,7 +506,10 @@
       "sourceNote": "공공데이터포털 공식 공지 원문 확인 (2026-11-28)",
       "title": "2026년 하반기 공공데이터 대국민 설문조사",
       "url": "https://www.data.go.kr/bbs/ntc/selectNotice.do?pageIndex=1&originId=NOTICE_0000000005138&searchOrder=REGIST_DT&atchFileId&nttApiYn=N&pageUnit=10&searchCondition2=2&searchKeyword1=%EC%B6%94%EC%B2%A8",
-      "winners": 160
+      "winners": 160,
+      "areas": [
+        "전국"
+      ]
     }
   ],
   "updatedAt": "2026-11-28"
