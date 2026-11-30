@@ -92,24 +92,6 @@
     },
     {
       "addedAt": "2026-11-26",
-      "announce": "2026-12-08",
-      "areas": [
-        "전국"
-      ],
-      "category": "커피",
-      "deadline": "2026-11-30",
-      "id": "yongin-youthlab",
-      "minutes": null,
-      "org": "용인청년LAB",
-      "prize": "커피+마카롱 기프티콘",
-      "region": "전국 (청년 프로그램)",
-      "sourceNote": "용인청년포털 공식 공지",
-      "title": "2026 용인청년LAB 설문조사 이벤트",
-      "url": "https://youth.yongin.go.kr/web/main/bbs/lab_notice/2763?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=lab_notice&baNotice=false&baOpenDay=false&baUse=true",
-      "winners": 100
-    },
-    {
-      "addedAt": "2026-11-26",
       "announce": null,
       "areas": [
         "전남",
@@ -126,24 +108,6 @@
       "title": "시민정책참여단 신규 가입 이벤트",
       "url": "https://gwangjuon.gwangju.go.kr/boardView.do?pageId=gwangjuon12&boardId=BD_EVENT&seq=80",
       "winners": 500
-    },
-    {
-      "addedAt": "2026-11-27",
-      "announce": "2026-12-07",
-      "areas": [
-        "전국"
-      ],
-      "category": "커피",
-      "deadline": "2026-11-30",
-      "id": "smyc-info-pongpong",
-      "minutes": null,
-      "org": "서울광역청년센터",
-      "prize": "커피쿠폰 기프티콘",
-      "region": "만 19~39세 청년",
-      "sourceNote": "서울광역청년센터 공식 안내",
-      "title": "정보퐁퐁 만족도 조사 이벤트",
-      "url": "https://www.smyc.kr/program/?bmode=view&idx=175384307",
-      "winners": 700
     },
     {
       "addedAt": "2026-11-27",
@@ -255,24 +219,6 @@
     },
     {
       "addedAt": "2026-11-27",
-      "announce": "2026-12-04",
-      "areas": [
-        "전국"
-      ],
-      "category": "커피",
-      "deadline": "2026-11-30",
-      "id": "nlk-research",
-      "minutes": null,
-      "org": "국립중앙도서관",
-      "prize": "모바일 커피쿠폰 5,000원",
-      "region": "전국 (연구회원)",
-      "sourceNote": "국립중앙도서관 공식 공지",
-      "title": "연구정보서비스 이용만족도 설문 조사",
-      "url": "https://nl.go.kr/rink/contents/R10400000000.do?schM=view&id=60010",
-      "winners": 50
-    },
-    {
-      "addedAt": "2026-11-27",
       "announce": null,
       "areas": [
         "전국"
@@ -288,24 +234,6 @@
       "title": "관광 브랜드 개발 의견수집 설문",
       "url": null,
       "winners": 200
-    },
-    {
-      "addedAt": "2026-11-27",
-      "announce": null,
-      "areas": [
-        "전국"
-      ],
-      "category": "포인트",
-      "deadline": "2026-11-30",
-      "id": "kiom-sns",
-      "minutes": null,
-      "org": "한국한의학연구원",
-      "prize": "네이버페이 5,000원",
-      "region": "전국",
-      "sourceNote": "한국한의학연구원 공식 SNS 게시 (폼 링크 확인 중)",
-      "title": "SNS 만족도 조사",
-      "url": null,
-      "winners": 100
     },
     {
       "addedAt": "2026-11-27",
@@ -450,24 +378,6 @@
       "title": "2026 VISIT JEJU SNS 콘텐츠 만족도 설문조사",
       "url": null,
       "winners": 15
-    },
-    {
-      "addedAt": "2026-11-27",
-      "announce": null,
-      "areas": [
-        "전국"
-      ],
-      "category": "커피",
-      "deadline": "2026-11-30",
-      "id": "kalis-public-data-survey",
-      "minutes": null,
-      "org": "국토안전관리원",
-      "prize": "모바일 커피 쿠폰",
-      "region": "공공데이터에 관심 있는 국민 누구나",
-      "sourceNote": "공공데이터포털 공식 공지 원문 확인 (2026-11-28)",
-      "title": "2026년 하반기 공공데이터 대국민 설문조사",
-      "url": "https://www.data.go.kr/bbs/ntc/selectNotice.do?pageIndex=1&originId=NOTICE_0000000005138&searchOrder=REGIST_DT&atchFileId&nttApiYn=N&pageUnit=10&searchCondition2=2&searchKeyword1=%EC%B6%94%EC%B2%A8",
-      "winners": 160
     },
     {
       "addedAt": "2026-11-29",
@@ -633,24 +543,6 @@
     },
     {
       "addedAt": "2026-11-30",
-      "announce": null,
-      "areas": [
-        "부산"
-      ],
-      "category": "기타",
-      "deadline": "2026-11-30",
-      "id": "busan-bukgu-ai",
-      "minutes": 3,
-      "org": "부산광역시 북구청",
-      "prize": "모바일 쿠폰 5,000원권",
-      "region": "부산 북구 주민",
-      "sourceNote": "부산 북구청 공식 게시판",
-      "title": "주민 대상 AI 인식도 설문조사",
-      "url": "https://www.bsbukgu.go.kr/board/view.do?boardId=BBS_0000023&paging=ok&startPage=190&dataSid=1109114",
-      "winners": 200
-    },
-    {
-      "addedAt": "2026-11-30",
       "announce": "2026-12-18",
       "areas": [
         "부산"
@@ -666,42 +558,6 @@
       "title": "희망북구 구정소식지 독자·주민 만족도 조사 이벤트",
       "url": "https://naver.me/F05NHH7j",
       "winners": 200
-    },
-    {
-      "addedAt": "2026-11-30",
-      "announce": "2026-12-04",
-      "areas": [
-        "경기"
-      ],
-      "category": "상품권",
-      "deadline": "2026-11-30",
-      "id": "seongnam-youth-quiz",
-      "minutes": null,
-      "org": "성남시",
-      "prize": "GS25 편의점 기프티콘 5,000원권",
-      "region": "성남청년다해 회원 누구나",
-      "sourceNote": "성남시 공식 청년 플랫폼",
-      "title": "성남청년다해 4분기 온라인 퀴즈 이벤트",
-      "url": "https://dept.seongnam.go.kr/youth/apply/online/quiz/detail/12",
-      "winners": 500
-    },
-    {
-      "addedAt": "2026-11-30",
-      "announce": "2026-12-07",
-      "areas": [
-        "전국"
-      ],
-      "category": "기타",
-      "deadline": "2026-11-30",
-      "id": "ulju-sns",
-      "minutes": null,
-      "org": "울산광역시 울주군",
-      "prize": "케이크 3만원 30명·치킨 2만원 50명·커피 1만원 150명 (총 230명)",
-      "region": "전국 (팔로워 누구나)",
-      "sourceNote": "울주군 공식 인스타그램 게시",
-      "title": "2026 울주군 공식 인스타그램 만족도 조사 EVENT",
-      "url": null,
-      "winners": 230
     },
     {
       "addedAt": "2026-11-30",
@@ -741,24 +597,6 @@
     },
     {
       "addedAt": "2026-11-30",
-      "announce": "2026-12-07",
-      "areas": [
-        "전국"
-      ],
-      "category": "상품권",
-      "deadline": "2026-11-30",
-      "id": "ilovewood-survey",
-      "minutes": null,
-      "org": "산림청",
-      "prize": "GS25 모바일 상품권 5,000원권",
-      "region": "전국",
-      "sourceNote": "I LOVE WOOD 캠페인 공식 인스타그램 게시 (산림청 주관)",
-      "title": "2026 I LOVE WOOD 캠페인 대국민 설문조사",
-      "url": null,
-      "winners": 100
-    },
-    {
-      "addedAt": "2026-11-30",
       "announce": null,
       "areas": [
         "전국"
@@ -777,24 +615,6 @@
     },
     {
       "addedAt": "2026-11-30",
-      "announce": null,
-      "areas": [
-        "전국"
-      ],
-      "category": "기타",
-      "deadline": "2026-11-30",
-      "id": "kmcc-2030-ai",
-      "minutes": null,
-      "org": "방송미디어통신위원회",
-      "prize": "기프티콘",
-      "region": "19~34세 청년",
-      "sourceNote": "방미통위 공식 SNS 게시",
-      "title": "2030 청년 AI 이용 실태 설문조사",
-      "url": null,
-      "winners": 5
-    },
-    {
-      "addedAt": "2026-11-30",
       "announce": "2026-12-04",
       "areas": [
         "전국"
@@ -810,7 +630,241 @@
       "title": "Visit Busan AI 여행 추천 서비스 체험 이벤트",
       "url": null,
       "winners": 30
+    },
+    {
+      "addedAt": "2026-12-01",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "포인트",
+      "deadline": "2026-12-28",
+      "id": "ebs-satisfaction",
+      "minutes": null,
+      "org": "EBS(한국교육방송공사)",
+      "prize": "네이버페이 포인트 쿠폰 5,000원",
+      "region": "전국",
+      "sourceNote": "EBS 공식 이벤트 페이지 (발표일 페이지 표기 오류로 미기재)",
+      "title": "2026 EBS 고객만족도 설문조사",
+      "url": "https://www.ebs.co.kr/customer/service/event/progressionofevent/1354589277556",
+      "winners": 400
+    },
+    {
+      "addedAt": "2026-12-01",
+      "announce": "2026-12-09",
+      "areas": [
+        "전국"
+      ],
+      "category": "기타",
+      "deadline": "2026-12-06",
+      "id": "ggtour-satisfaction",
+      "minutes": 2,
+      "org": "경기관광공사",
+      "prize": "여기어때 5만원권 50명·컴포즈 돌체라떼 500명",
+      "region": "전국",
+      "sourceNote": "경기관광공사 공식 페이지 게시 (폼 링크 확인 중)",
+      "title": "경기관광 플랫폼 이용 만족도 조사",
+      "url": null,
+      "winners": 550
+    },
+    {
+      "addedAt": "2026-12-01",
+      "announce": "2026-12-10",
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-03",
+      "id": "daegu-sns",
+      "minutes": null,
+      "org": "대구광역시",
+      "prize": "메가커피 아메리카노",
+      "region": "전국 (대구 SNS 이용자)",
+      "sourceNote": "대구광역시 공식 인스타그램 게시",
+      "title": "대구광역시 SNS 만족도 조사 이벤트",
+      "url": null,
+      "winners": 100
+    },
+    {
+      "addedAt": "2026-12-01",
+      "announce": "2026-12-10",
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-03",
+      "id": "hanam-sns",
+      "minutes": null,
+      "org": "하남문화재단",
+      "prize": "메가커피 아메리카노 R 기프티콘",
+      "region": "전국",
+      "sourceNote": "하남문화재단 공식 인스타그램 게시",
+      "title": "2026 하남문화재단 SNS 만족도 조사",
+      "url": null,
+      "winners": 150
+    },
+    {
+      "addedAt": "2026-12-01",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "포인트",
+      "deadline": "2026-12-06",
+      "id": "seosan-sns",
+      "minutes": null,
+      "org": "서산시",
+      "prize": "네이버페이 1만원권",
+      "region": "전국",
+      "sourceNote": "서산시 공식 인스타그램·페이스북 게시",
+      "title": "2026 서산시 SNS 채널 만족도 설문조사",
+      "url": null,
+      "winners": 100
+    },
+    {
+      "addedAt": "2026-12-01",
+      "announce": "2026-12-16",
+      "areas": [
+        "전국"
+      ],
+      "category": "기타",
+      "deadline": "2026-12-14",
+      "id": "anseong-sns",
+      "minutes": null,
+      "org": "안성시",
+      "prize": "네이버페이 2만원권 5명·1만원권 5명·메가커피 아메리카노 100명",
+      "region": "전국",
+      "sourceNote": "안성시청 공식 인스타그램 게시",
+      "title": "안성시 SNS 만족도 조사 이벤트",
+      "url": null,
+      "winners": 110
+    },
+    {
+      "addedAt": "2026-12-01",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-25",
+      "id": "kca-choking",
+      "minutes": null,
+      "org": "한국소비자원",
+      "prize": "투썸플레이스 커피 상품권 4,700원권",
+      "region": "19세 이상 전국민",
+      "sourceNote": "한국소비자원 공식 공지 (SNS 게시+네이버폼 설문, 온라인 완결)",
+      "title": "KCA 글로벌 어린이 삼킴사고 예방 캠페인",
+      "url": "https://www.kca.go.kr/home/sub.do?menukey=4003&mode=view&no=1004582867",
+      "winners": 200
+    },
+    {
+      "addedAt": "2026-12-01",
+      "announce": "2026-12-16",
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2026-12-11",
+      "id": "dasi-satisfaction",
+      "minutes": null,
+      "org": "서울특별시립 다시함께상담센터",
+      "prize": "모바일 상품권 3,000원권",
+      "region": "다시함께상담센터 홈페이지·반성매매 시민참여 플랫폼 이용 경험자",
+      "sourceNote": "다시함께상담센터 공식 게시",
+      "title": "2026 다시함께상담센터 만족도 조사 이벤트",
+      "url": "https://www.dasi.or.kr/html/news/center_activity.php?bgu=view&idx=2508",
+      "winners": 100
+    },
+    {
+      "addedAt": "2026-12-01",
+      "announce": null,
+      "areas": [
+        "서울"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-15",
+      "id": "guro-library",
+      "minutes": null,
+      "org": "구로기적의도서관",
+      "prize": "커피 기프티콘",
+      "region": "구로구 통합도서관 회원",
+      "sourceNote": "구로기적의도서관 공식 인스타그램 게시",
+      "title": "2026 구로기적의도서관 이용자 만족도 조사",
+      "url": null,
+      "winners": 60
+    },
+    {
+      "addedAt": "2026-12-01",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-10",
+      "id": "court-library",
+      "minutes": null,
+      "org": "법원도서관",
+      "prize": "커피 쿠폰",
+      "region": "법원도서관 홈페이지 이용자",
+      "sourceNote": "법원도서관 공식 인스타그램 게시 (선착순 200명)",
+      "title": "2026년 하반기 법원도서관 홈페이지 이용자 만족도 조사",
+      "url": null,
+      "winners": 200
+    },
+    {
+      "addedAt": "2026-12-01",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2026-12-02",
+      "id": "busan-news",
+      "minutes": null,
+      "org": "부산광역시",
+      "prize": "모바일상품권 1만원권",
+      "region": "부산시 홈페이지·인터넷뉴스 회원",
+      "sourceNote": "부산광역시 공식 설문 페이지",
+      "title": "2026년 부산시 인터넷뉴스 이용자 만족도 조사",
+      "url": "https://www.busan.go.kr/minwon/survey/view?srchSttus=&qestnarNo=540",
+      "winners": 20
+    },
+    {
+      "addedAt": "2026-12-01",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "포인트",
+      "deadline": "2026-12-02",
+      "id": "kodma-brand",
+      "minutes": null,
+      "org": "한국중소벤처기업유통원",
+      "prize": "네이버페이 3,000원권",
+      "region": "전국",
+      "sourceNote": "한국중소벤처기업유통원 공식 인스타그램 게시",
+      "title": "소상공인 온라인 판로지원사업 브랜드 인지도 설문조사",
+      "url": null,
+      "winners": 100
+    },
+    {
+      "addedAt": "2026-12-01",
+      "announce": "2026-12-09",
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2026-12-06",
+      "id": "nsinfo-survey",
+      "minutes": null,
+      "org": "원자력안전정보공유포털",
+      "prize": "올리브영 1만원권 상품권",
+      "region": "전국",
+      "sourceNote": "원자력안전정보공유포털 공식 공지 (2차 출처 3건 일치, 폼 링크 확인 중)",
+      "title": "원자력안전정보공유포털 홍보 접촉 경험 설문조사",
+      "url": null,
+      "winners": 100
     }
   ],
-  "updatedAt": "2026-11-30"
+  "updatedAt": "2026-12-01"
 }
