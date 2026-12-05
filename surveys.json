@@ -939,24 +939,6 @@
     },
     {
       "addedAt": "2026-12-05",
-      "announce": "2026-12-09",
-      "areas": [
-        "전국"
-      ],
-      "category": "커피",
-      "deadline": "2026-12-05",
-      "id": "rcs-satisfaction",
-      "minutes": 5,
-      "org": "지역문화진흥원",
-      "prize": "커피 기프티콘",
-      "region": "전국",
-      "sourceNote": "지역문화진흥원 공식 설문 폼 확인 (2차 출처 대조, 폼 접수 12.6 00:00까지·12.5 밤 마감)",
-      "title": "2026 지역문화진흥원 누리집·뉴스레터 이용자 만족도 조사",
-      "url": null,
-      "winners": 500
-    },
-    {
-      "addedAt": "2026-12-05",
       "announce": "2026-12-18",
       "areas": [
         "전국"
@@ -1080,7 +1062,151 @@
       "title": "한류 조사연구 아카이브 만족도 조사 이벤트",
       "url": "https://www.instagram.com/p/DgY6P-xlOF4/",
       "winners": 30
+    },
+    {
+      "addedAt": "2026-12-06",
+      "announce": "2026-12-10",
+      "areas": [
+        "전국"
+      ],
+      "category": "포인트",
+      "deadline": "2026-12-08",
+      "id": "suncheon-tour-sns",
+      "minutes": null,
+      "org": "순천시(순천관광)",
+      "prize": "네이버페이 모바일 상품권 1만원권 30명·5천원권 200명",
+      "region": "전국 (순천관광 공식 SNS 이용자)",
+      "sourceNote": "순천관광 공식 인스타그램 게시 직접 확인 (12/2~12/8, 네이버페이 총 230명, 발표 12/10)",
+      "title": "2026 순천관광 SNS 만족도 설문조사 이벤트",
+      "url": "https://www.instagram.com/p/DgbtFqMD0zK/",
+      "winners": 230
+    },
+    {
+      "addedAt": "2026-12-06",
+      "announce": "2027-01-13",
+      "areas": [
+        "전남"
+      ],
+      "category": "기타",
+      "deadline": "2026-12-31",
+      "id": "yeosu-life-culture",
+      "minutes": null,
+      "org": "여수시 생활문화센터",
+      "prize": "목 마사지기",
+      "region": "여수시민·생활문화센터 이용자",
+      "sourceNote": "여수시청 공지사항 직접 확인 (네이버폼 온라인 설문)",
+      "title": "여수시 생활문화센터 설문조사",
+      "url": "https://yeosu.go.kr/www/govt/news/notice?idx=585466&mode=view",
+      "winners": 66
+    },
+    {
+      "addedAt": "2026-12-06",
+      "announce": "2026-12-17",
+      "areas": [
+        "경기"
+      ],
+      "category": "기타",
+      "deadline": "2026-12-14",
+      "id": "suwon-saebit-talk",
+      "minutes": null,
+      "org": "수원시",
+      "prize": "치킨 모바일쿠폰",
+      "region": "새빛톡톡 회원 누구나",
+      "sourceNote": "수원시 새빛톡톡 설문 페이지 직접 확인 (11/30~12/14, 2,597명 참여 중)",
+      "title": "2026 새빛톡톡 이용자 만족도 조사",
+      "url": "https://www.suwon.go.kr:22834/mpropose/srvy/view.do?srvySn=2611300003",
+      "winners": 100
+    },
+    {
+      "addedAt": "2026-12-06",
+      "announce": "2026-12-18",
+      "areas": [
+        "전국"
+      ],
+      "category": "기타",
+      "deadline": "2026-12-14",
+      "id": "jeju-youtube-survey",
+      "minutes": null,
+      "org": "제주특별자치도",
+      "prize": "배달의민족 3만원권 5명·올리브영 2만원권 10명·네이버페이 1만원권 45명",
+      "region": "전국 (제주도 유튜브 채널 이용자)",
+      "sourceNote": "제주도 공식 인스타그램 게시 직접 확인",
+      "title": "2026 제주도 유튜브 만족도 조사 이벤트",
+      "url": "https://www.instagram.com/p/DgWVkokD639/",
+      "winners": 60
+    },
+    {
+      "addedAt": "2026-12-06",
+      "announce": "2026-12-11",
+      "areas": [
+        "경기"
+      ],
+      "category": "상품권",
+      "deadline": "2026-12-09",
+      "id": "yongin-youth-quiz",
+      "minutes": null,
+      "org": "용인시 청년정책과",
+      "prize": "CU편의점 모바일 상품권 1만원권",
+      "region": "용인시 청년정책과 유튜브 이용자",
+      "sourceNote": "용인시 청년정책과 공식 유튜브 설명란 직접 확인 (정답 댓글+참여폼, 온라인 완결)",
+      "title": "청년지원 정보 어디서 찾을 수 있을까?! 댓글 퀴즈 이벤트",
+      "url": "https://www.youtube.com/watch?v=YVpLiTuPmf0",
+      "winners": 50
+    },
+    {
+      "addedAt": "2026-12-06",
+      "announce": "2026-12-30",
+      "areas": [
+        "경기"
+      ],
+      "category": "포인트",
+      "deadline": "2026-12-21",
+      "id": "gg-hot-quiz",
+      "minutes": null,
+      "org": "경기도",
+      "prize": "네이버페이 포인트 5천원권",
+      "region": "경기도 뉴스레터 구독자 누구나",
+      "sourceNote": "경기도청 공식 이벤트 페이지 직접 확인 (매주 50명·총 200명)",
+      "title": "나의 경기도 핫 연말 퀴즈 이벤트",
+      "url": "https://www.gg.go.kr/cont/myggd_hot/user/event26.do",
+      "winners": 200
+    },
+    {
+      "addedAt": "2026-12-06",
+      "announce": "2026-12-08",
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2026-12-06",
+      "id": "mopb-donworry-quiz",
+      "minutes": null,
+      "org": "기획예산처",
+      "prize": "5천원 상당 편의점 쿠폰",
+      "region": "전국",
+      "sourceNote": "기획예산처 공식 인스타그램 게시 직접 확인 (당일 마감)",
+      "title": "매주 화요일 돈워리 퀴즈 DAY",
+      "url": "https://www.instagram.com/p/DgZhuqDHWBD/",
+      "winners": 10
+    },
+    {
+      "addedAt": "2026-12-06",
+      "announce": "2026-12-18",
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2026-12-13",
+      "id": "moj-crime365",
+      "minutes": null,
+      "org": "법무부 범죄예방365",
+      "prize": "배달의민족 상품권 3천원권",
+      "region": "전국",
+      "sourceNote": "범죄예방365 공식 인스타그램 게시 직접 확인 (네이버폼 설문, 온라인 완결)",
+      "title": "범죄예방365 SNS 만족도조사 이벤트",
+      "url": "https://www.instagram.com/p/DggeVGomOpP/",
+      "winners": 100
     }
   ],
-  "updatedAt": "2026-12-05"
+  "updatedAt": "2026-12-06"
 }
