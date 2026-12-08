@@ -75,24 +75,6 @@
     },
     {
       "addedAt": "2026-11-27",
-      "announce": "2026-12-11",
-      "areas": [
-        "강원"
-      ],
-      "category": "커피",
-      "deadline": "2026-12-08",
-      "id": "gwcf-satisfaction",
-      "minutes": null,
-      "org": "강원문화재단",
-      "prize": "커피 쿠폰",
-      "region": "강원도민·재단 고객",
-      "sourceNote": "강원문화재단 공식 홈페이지",
-      "title": "2026 고객만족도조사",
-      "url": "https://www.gwcf.or.kr/ko",
-      "winners": 100
-    },
-    {
-      "addedAt": "2026-11-27",
       "announce": null,
       "areas": [
         "경기"
@@ -108,24 +90,6 @@
       "title": "2026 스마트도서관 이용 만족도 조사",
       "url": "https://www.snlib.go.kr/jw/menu/11008/bbs/20001/bbsPostDetail.do?currentPageNo=1&manageCd=MJ&postIdx=211389&siteCd=jw",
       "winners": 3
-    },
-    {
-      "addedAt": "2026-11-27",
-      "announce": "2026-12-11",
-      "areas": [
-        "전국"
-      ],
-      "category": "커피",
-      "deadline": "2026-12-08",
-      "id": "gangseo-sns",
-      "minutes": null,
-      "org": "서울특별시 강서구",
-      "prize": "커피 5,000원권 150명·올리브영 20명",
-      "region": "전국",
-      "sourceNote": "강서구청 공식 SNS 게시 (폼 링크 확인 중)",
-      "title": "2026 SNS 만족도 조사 이벤트",
-      "url": null,
-      "winners": 170
     },
     {
       "addedAt": "2026-11-28",
@@ -579,24 +543,6 @@
     },
     {
       "addedAt": "2026-12-03",
-      "announce": "2026-12-09",
-      "areas": [
-        "경기"
-      ],
-      "category": "포인트",
-      "deadline": "2026-12-08",
-      "id": "suwon-media-survey",
-      "minutes": null,
-      "org": "수원시미디어센터",
-      "prize": "네이버페이 1만원권 10명·투썸플레이스 아메리카노 L 20명",
-      "region": "전국 (SNS 이용자)",
-      "sourceNote": "수원시미디어센터 공식 SNS 게시 (2차 출처 확인)",
-      "title": "수미센에서 하고싶은 것은? 설문조사 이벤트",
-      "url": null,
-      "winners": 30
-    },
-    {
-      "addedAt": "2026-12-03",
       "announce": "2026-12-17",
       "areas": [
         "경기"
@@ -774,24 +720,6 @@
       "title": "한류 조사연구 아카이브 만족도 조사 이벤트",
       "url": "https://www.instagram.com/p/DgY6P-xlOF4/",
       "winners": 30
-    },
-    {
-      "addedAt": "2026-12-06",
-      "announce": "2026-12-10",
-      "areas": [
-        "전국"
-      ],
-      "category": "포인트",
-      "deadline": "2026-12-08",
-      "id": "suncheon-tour-sns",
-      "minutes": null,
-      "org": "순천시(순천관광)",
-      "prize": "네이버페이 모바일 상품권 1만원권 30명·5천원권 200명",
-      "region": "전국 (순천관광 공식 SNS 이용자)",
-      "sourceNote": "순천관광 공식 인스타그램 게시 직접 확인 (12/2~12/8, 네이버페이 총 230명, 발표 12/10)",
-      "title": "2026 순천관광 SNS 만족도 설문조사 이벤트",
-      "url": "https://www.instagram.com/p/DgbtFqMD0zK/",
-      "winners": 230
     },
     {
       "addedAt": "2026-12-06",
@@ -1208,7 +1136,61 @@
       "title": "2026 한국문화예술교육진흥원 SNS 만족도 조사",
       "url": "https://www.instagram.com/p/DgWthqUjYfj/",
       "winners": 30
+    },
+    {
+      "addedAt": "2026-12-09",
+      "announce": "2026-12-22",
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2026-12-11",
+      "id": "lti-satisfaction",
+      "minutes": null,
+      "org": "한국문학번역원",
+      "prize": "배달의민족 상품권 1만원권",
+      "region": "전국",
+      "sourceNote": "한국문학번역원 공식 공지 직접 확인 (12/2~12/11, 구글폼 온라인 설문)",
+      "title": "2026년 하반기 대표 웹사이트 이용자 만족도 조사 이벤트",
+      "url": "https://ltikorea.or.kr/",
+      "winners": 50
+    },
+    {
+      "addedAt": "2026-12-09",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-16",
+      "id": "modu-satisfaction",
+      "minutes": null,
+      "org": "행정안전부 모두의 광장",
+      "prize": "커피 모바일 쿠폰",
+      "region": "전국 (모두의 광장 이용자)",
+      "sourceNote": "행정안전부 모두의 광장 공식 안내 (2차 출처 확인, 로그인 필요)",
+      "title": "모두의 광장 누리집 이용자 만족도 조사",
+      "url": null,
+      "winners": 100
+    },
+    {
+      "addedAt": "2026-12-09",
+      "announce": "2026-12-29",
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-28",
+      "id": "seoul-datahub-satisfaction",
+      "minutes": null,
+      "org": "서울특별시 데이터전략과",
+      "prize": "스타벅스 e카드 교환권 5만원권 3명·스타벅스 아메리카노 30명",
+      "region": "전국 (서울 데이터 허브 이용자)",
+      "sourceNote": "서울특별시 공식 뉴스 직접 확인",
+      "title": "서울 데이터 허브 이용 만족도 조사",
+      "url": "https://news.seoul.go.kr/gov/archives/573585",
+      "winners": 33
     }
   ],
-  "updatedAt": "2026-12-08"
+  "updatedAt": "2026-12-09"
 }
