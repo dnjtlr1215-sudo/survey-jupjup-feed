@@ -93,24 +93,6 @@
     },
     {
       "addedAt": "2026-11-29",
-      "announce": "2026-12-18",
-      "areas": [
-        "서울"
-      ],
-      "category": "커피",
-      "deadline": "2026-12-10",
-      "id": "seocho-top10news",
-      "minutes": null,
-      "org": "서울특별시 서초구",
-      "prize": "모바일 커피 기프티콘",
-      "region": "서초구민",
-      "sourceNote": "서초구청 공식 SNS 게시",
-      "title": "서초구민이 직접 뽑는 2026 서초 10대 뉴스 투표",
-      "url": null,
-      "winners": 300
-    },
-    {
-      "addedAt": "2026-11-29",
       "announce": "2026-12-16",
       "areas": [
         "전국"
@@ -308,24 +290,6 @@
       "winners": 60
     },
     {
-      "addedAt": "2026-12-01",
-      "announce": null,
-      "areas": [
-        "전국"
-      ],
-      "category": "커피",
-      "deadline": "2026-12-10",
-      "id": "court-library",
-      "minutes": null,
-      "org": "법원도서관",
-      "prize": "커피 쿠폰",
-      "region": "법원도서관 홈페이지 이용자",
-      "sourceNote": "법원도서관 공식 인스타그램 게시 (선착순 200명)",
-      "title": "2026년 하반기 법원도서관 홈페이지 이용자 만족도 조사",
-      "url": null,
-      "winners": 200
-    },
-    {
       "addedAt": "2026-12-02",
       "announce": "2026-12-17",
       "areas": [
@@ -488,24 +452,6 @@
       "winners": 40
     },
     {
-      "addedAt": "2026-12-03",
-      "announce": "2026-12-15",
-      "areas": [
-        "서울"
-      ],
-      "category": "포인트",
-      "deadline": "2026-12-10",
-      "id": "jongno-culture-survey",
-      "minutes": null,
-      "org": "종로문화재단",
-      "prize": "네이버페이 모바일상품권",
-      "region": "전국 (종로문화재단 SNS 이용자)",
-      "sourceNote": "종로문화재단 공식 SNS 게시 (2차 출처 확인)",
-      "title": "2026 홍보채널 이용현황·만족도 조사 이벤트",
-      "url": null,
-      "winners": 100
-    },
-    {
       "addedAt": "2026-12-04",
       "announce": "2026-12-29",
       "areas": [
@@ -614,42 +560,6 @@
       "winners": 300
     },
     {
-      "addedAt": "2026-12-05",
-      "announce": null,
-      "areas": [
-        "경기"
-      ],
-      "category": "커피",
-      "deadline": "2026-12-10",
-      "id": "gyeonggi-tokd-satisfaction",
-      "minutes": null,
-      "org": "경기도",
-      "prize": "커피쿠폰 5,000원권",
-      "region": "경기도민 (경기똑D 이용자)",
-      "sourceNote": "경기도청 공식 안내",
-      "title": "2026년 경기똑D 이용자 만족도 조사",
-      "url": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=570&bIdx=277247824&page=1&menuId=1590&bcIdx=531",
-      "winners": 800
-    },
-    {
-      "addedAt": "2026-12-05",
-      "announce": "2026-12-11",
-      "areas": [
-        "전국"
-      ],
-      "category": "커피",
-      "deadline": "2026-12-10",
-      "id": "kofice-hallyu-survey",
-      "minutes": 4,
-      "org": "한국국제문화교류진흥원",
-      "prize": "투썸플레이스 아메리카노 기프티콘",
-      "region": "전국",
-      "sourceNote": "한국국제문화교류진흥원 공식 인스타그램 게시 (2차 출처 확인)",
-      "title": "한류 조사연구 아카이브 만족도 조사 이벤트",
-      "url": "https://www.instagram.com/p/DgY6P-xlOF4/",
-      "winners": 30
-    },
-    {
       "addedAt": "2026-12-06",
       "announce": "2027-01-13",
       "areas": [
@@ -756,24 +666,6 @@
       "title": "기쁨ON 대전육아 포털 이용 만족도 조사",
       "url": "https://daejeon.childcare.go.kr/ccef/community/notice/NoticeSl.jsp?flag=Sl&BBSGB=47&BID=220597",
       "winners": 15
-    },
-    {
-      "addedAt": "2026-12-07",
-      "announce": "2026-12-23",
-      "areas": [
-        "경기"
-      ],
-      "category": "커피",
-      "deadline": "2026-12-10",
-      "id": "gwangmyeong-top10-news",
-      "minutes": null,
-      "org": "광명시",
-      "prize": "커피 쿠폰",
-      "region": "광명시민",
-      "sourceNote": "광명시 공식 안내 (언론 보도 확인)",
-      "title": "2026년 광명시 10대 뉴스 시민 설문조사",
-      "url": null,
-      "winners": 500
     },
     {
       "addedAt": "2026-12-07",
@@ -1172,7 +1064,187 @@
       "title": "2026 연수문화재단 고객 만족도 조사",
       "url": null,
       "winners": 50
+    },
+    {
+      "addedAt": "2026-12-11",
+      "announce": "2026-12-24",
+      "areas": [
+        "서울"
+      ],
+      "category": "기타",
+      "deadline": "2026-12-21",
+      "id": "yongsan-top10-news-2026",
+      "minutes": null,
+      "org": "서울특별시 용산구",
+      "prize": "케이크·치킨 세트·커피 모바일 교환권",
+      "region": "용산구민 대상 온라인 투표",
+      "sourceNote": "용산구청 공식 보도자료 직접 확인 (투표 12/10~12/21 18시)",
+      "title": "2026 용산구 10대 뉴스 온라인 투표",
+      "url": "https://www.yongsan.go.kr/portal/bbs/B0000043/view.do?nttId=773151&menuNo=200230&pageIndex=",
+      "winners": 140
+    },
+    {
+      "addedAt": "2026-12-11",
+      "announce": "2026-12-24",
+      "areas": [
+        "전국"
+      ],
+      "category": "기타",
+      "deadline": "2026-12-18",
+      "id": "seoul-top10-news-2026",
+      "minutes": null,
+      "org": "서울특별시",
+      "prize": "BBQ 황금올리브치킨+콜라 세트 50명·투썸플레이스 아메리카노 R 300명",
+      "region": "누구나 (서울시민 포함)",
+      "sourceNote": "서울시 공식 뉴스 직접 확인 (투표 12/7~12/18, 엠보팅·다음 캠페인 경유 온라인 투표)",
+      "title": "2026 서울시 10대 뉴스 시민 투표",
+      "url": "https://news.seoul.go.kr/gov/archives/582305",
+      "winners": 350
+    },
+    {
+      "addedAt": "2026-12-11",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-18",
+      "id": "gyeonggi-council-homepage-satisfaction",
+      "minutes": null,
+      "org": "경기도의회",
+      "prize": "커피 기프티콘",
+      "region": "누구나",
+      "sourceNote": "경기도의회 지역상담소 공식 게시판 직접 확인",
+      "title": "경기도의회 홈페이지 만족도 설문조사",
+      "url": "https://www.ggc.go.kr/site/regional/board/icheon/19630",
+      "winners": 100
+    },
+    {
+      "addedAt": "2026-12-11",
+      "announce": "2026-12-16",
+      "areas": [
+        "전국"
+      ],
+      "category": "포인트",
+      "deadline": "2026-12-13",
+      "id": "scienceall-satisfaction",
+      "minutes": null,
+      "org": "한국과학창의재단(사이언스올)",
+      "prize": "네이버페이 상품권 2만원권 10명·5천원권 200명",
+      "region": "전국",
+      "sourceNote": "사이언스올 공식 설문폼 직접 확인 (성인용 폼)",
+      "title": "[사이언스올] 이용 만족도 조사 EVENT",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfVcVA6Yd4877LqaArsSL-1pgCQaSXeMXyQk-kcSy-UgGfLXQ/viewform",
+      "winners": 210
+    },
+    {
+      "addedAt": "2026-12-11",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2026-12-12",
+      "id": "mois-disaster-quiz",
+      "minutes": null,
+      "org": "행정안전부",
+      "prize": "편의점 상품권 5,000원권",
+      "region": "전국",
+      "sourceNote": "행안부 공식 퀴즈폼 직접 확인 + 정책브리핑 보도자료로 캠페인 실재 확인",
+      "title": "풍수해·지진재해보험 OX 퀴즈",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA/viewform",
+      "winners": 1000
+    },
+    {
+      "addedAt": "2026-12-11",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-13",
+      "id": "komsco-mobileid-satisfaction",
+      "minutes": null,
+      "org": "한국조폐공사",
+      "prize": "커피 쿠폰",
+      "region": "전국 (모바일신분증 사용 경험자)",
+      "sourceNote": "한국조폐공사 공식 인스타그램 게시 직접 확인",
+      "title": "모바일신분증 만족도 조사",
+      "url": "https://www.instagram.com/p/DgW6ddBOm7P/",
+      "winners": 250
+    },
+    {
+      "addedAt": "2026-12-11",
+      "announce": "2026-12-17",
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-13",
+      "id": "ipa-web-satisfaction",
+      "minutes": null,
+      "org": "인천항만공사",
+      "prize": "아메리카노 기프티콘",
+      "region": "전국",
+      "sourceNote": "인천항만공사 공식 인스타그램 게시 직접 확인",
+      "title": "인천항만공사 웹서비스 만족도 조사",
+      "url": "https://www.instagram.com/p/DgWt8r9BkxQ/",
+      "winners": 200
+    },
+    {
+      "addedAt": "2026-12-11",
+      "announce": "2026-12-31",
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-25",
+      "id": "nps-webzine-chosung-quiz",
+      "minutes": null,
+      "org": "국민연금공단",
+      "prize": "커피 기프티콘",
+      "region": "전국",
+      "sourceNote": "국민연금 공식 웹진 이벤트 페이지 직접 확인",
+      "title": "국민연금 웹진 <내 곁에 국민연금> 하반기호 초성 퀴즈",
+      "url": "https://www.npswebzine.kr/html/vol206/event-02.php",
+      "winners": 15
+    },
+    {
+      "addedAt": "2026-12-11",
+      "announce": "2026-12-31",
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2026-12-25",
+      "id": "nps-webzine-ox-quiz",
+      "minutes": null,
+      "org": "국민연금공단",
+      "prize": "편의점 기프티콘 1만원권",
+      "region": "전국",
+      "sourceNote": "국민연금 공식 웹진 이벤트 페이지 직접 확인",
+      "title": "국민연금 웹진 <내 곁에 국민연금> 하반기호 OX 퀴즈",
+      "url": "https://www.npswebzine.kr/html/vol206/event-03.php",
+      "winners": 15
+    },
+    {
+      "addedAt": "2026-12-11",
+      "announce": "2026-12-15",
+      "areas": [
+        "전국"
+      ],
+      "category": "기타",
+      "deadline": "2026-12-13",
+      "id": "kmrb-sns-satisfaction",
+      "minutes": null,
+      "org": "영상물등급위원회",
+      "prize": "투썸플레이스 스초생 케이크 5명·컬쳐랜드 모바일 문화상품권 2만원권 30명",
+      "region": "전국",
+      "sourceNote": "공식 계정 실재 확인·2차 출처 3건 일치 (공식 게시물 직접 열람 미완, url null)",
+      "title": "영상물등급위원회 SNS 이용자 만족도 조사 EVENT",
+      "url": null,
+      "winners": 35
     }
   ],
-  "updatedAt": "2026-12-10"
+  "updatedAt": "2026-12-11"
 }
