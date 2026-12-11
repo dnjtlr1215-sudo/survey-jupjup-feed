@@ -19,43 +19,6 @@
       "winners": 1000
     },
     {
-      "addedAt": "2026-11-26",
-      "announce": null,
-      "areas": [
-        "전남",
-        "광주"
-      ],
-      "category": "커피",
-      "deadline": "2026-12-11",
-      "id": "gwangjuon-join",
-      "minutes": 3,
-      "org": "전남광주소통온(ON)",
-      "prize": "5,000원 상당 커피교환권",
-      "region": "전남·광주 거주 (만 14세 이상)",
-      "sourceNote": "전남광주통합특별시 공식 이벤트 (가입 시 자동 응모)",
-      "title": "시민정책참여단 신규 가입 이벤트",
-      "url": "https://gwangjuon.gwangju.go.kr/boardView.do?pageId=gwangjuon12&boardId=BD_EVENT&seq=80",
-      "winners": 500
-    },
-    {
-      "addedAt": "2026-11-27",
-      "announce": "2026-12-18",
-      "areas": [
-        "전국"
-      ],
-      "category": "커피",
-      "deadline": "2026-12-11",
-      "id": "suwon-museum-homepage",
-      "minutes": null,
-      "org": "수원시립미술관",
-      "prize": "모바일 커피 기프티콘",
-      "region": "전국",
-      "sourceNote": "수원시립미술관 공식 SNS·홈페이지 게시 (폼 링크 확인 중)",
-      "title": "2026 하반기 홈페이지 만족도 조사",
-      "url": null,
-      "winners": 20
-    },
-    {
       "addedAt": "2026-11-27",
       "announce": null,
       "areas": [
@@ -255,24 +218,6 @@
     },
     {
       "addedAt": "2026-12-01",
-      "announce": "2026-12-16",
-      "areas": [
-        "전국"
-      ],
-      "category": "상품권",
-      "deadline": "2026-12-11",
-      "id": "dasi-satisfaction",
-      "minutes": null,
-      "org": "서울특별시립 다시함께상담센터",
-      "prize": "모바일 상품권 3,000원권",
-      "region": "다시함께상담센터 홈페이지·반성매매 시민참여 플랫폼 이용 경험자",
-      "sourceNote": "다시함께상담센터 공식 게시",
-      "title": "2026 다시함께상담센터 만족도 조사 이벤트",
-      "url": "https://www.dasi.or.kr/html/news/center_activity.php?bgu=view&idx=2508",
-      "winners": 100
-    },
-    {
-      "addedAt": "2026-12-01",
       "announce": null,
       "areas": [
         "서울"
@@ -468,78 +413,6 @@
       "title": "2026년 재외교육기관포털 서비스 만족도 조사",
       "url": "https://okep.moe.go.kr/board/view.do?board_manager_seq=1&board_seq=41472&menu_seq=217",
       "winners": 50
-    },
-    {
-      "addedAt": "2026-12-04",
-      "announce": "2026-12-18",
-      "areas": [
-        "전남"
-      ],
-      "category": "상품권",
-      "deadline": "2026-12-11",
-      "id": "mokpo-health-satisfaction",
-      "minutes": null,
-      "org": "국립목포대학교 학생의료지원센터",
-      "prize": "모바일 상품권 5천원권",
-      "region": "국립목포대학교 구성원 (의료지원센터 이용자)",
-      "sourceNote": "국립목포대학교 공식 공지",
-      "title": "2026년 2학기 의료지원센터 이용 만족도 설문조사",
-      "url": "https://health.mokpo.ac.kr/bbs/health/2077/287606/artclView.do",
-      "winners": 50
-    },
-    {
-      "addedAt": "2026-12-05",
-      "announce": "2026-12-18",
-      "areas": [
-        "전국"
-      ],
-      "category": "커피",
-      "deadline": "2026-12-11",
-      "id": "incheon-homepage-survey",
-      "minutes": null,
-      "org": "인천광역시",
-      "prize": "커피쿠폰",
-      "region": "전국 (인천광역시 대표 누리집 이용자)",
-      "sourceNote": "인천광역시 공식 설문 페이지",
-      "title": "인천광역시 대표 누리집 이용 만족도 설문조사",
-      "url": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1304&srchSttus=",
-      "winners": 100
-    },
-    {
-      "addedAt": "2026-12-05",
-      "announce": "2026-12-30",
-      "areas": [
-        "서울"
-      ],
-      "category": "포인트",
-      "deadline": "2026-12-11",
-      "id": "yongsan-sns-survey",
-      "minutes": null,
-      "org": "서울특별시 용산구",
-      "prize": "네이버페이 1만원권",
-      "region": "용산구 공식 SNS 구독자",
-      "sourceNote": "용산구청 공식 SNS 게시 (2차 출처 확인)",
-      "title": "2026 용산구 SNS 만족도 조사",
-      "url": null,
-      "winners": 80
-    },
-    {
-      "addedAt": "2026-12-05",
-      "announce": "2026-12-17",
-      "areas": [
-        "인천"
-      ],
-      "category": "기타",
-      "deadline": "2026-12-11",
-      "id": "gyeyang-sns-survey",
-      "minutes": null,
-      "org": "인천광역시 계양구",
-      "prize": "파리바게뜨 티라미수 케이크 모바일 쿠폰",
-      "region": "계양구 공식 SNS 이용자",
-      "sourceNote": "계양구청 공식 SNS 게시 (2차 출처 확인)",
-      "title": "2026년도 계양구 공식 SNS 만족도 조사",
-      "url": null,
-      "winners": 30
     },
     {
       "addedAt": "2026-12-05",
@@ -887,24 +760,6 @@
     },
     {
       "addedAt": "2026-12-09",
-      "announce": "2026-12-22",
-      "areas": [
-        "전국"
-      ],
-      "category": "상품권",
-      "deadline": "2026-12-11",
-      "id": "lti-satisfaction",
-      "minutes": null,
-      "org": "한국문학번역원",
-      "prize": "배달의민족 상품권 1만원권",
-      "region": "전국",
-      "sourceNote": "한국문학번역원 공식 공지 직접 확인 (12/2~12/11, 구글폼 온라인 설문)",
-      "title": "2026년 하반기 대표 웹사이트 이용자 만족도 조사 이벤트",
-      "url": "https://ltikorea.or.kr/",
-      "winners": 50
-    },
-    {
-      "addedAt": "2026-12-09",
       "announce": null,
       "areas": [
         "전국"
@@ -959,24 +814,6 @@
     },
     {
       "addedAt": "2026-12-10",
-      "announce": "2026-12-14",
-      "areas": [
-        "전국"
-      ],
-      "category": "커피",
-      "deadline": "2026-12-11",
-      "id": "kspo-sns-satisfaction",
-      "minutes": null,
-      "org": "국민체육진흥공단",
-      "prize": "아메리카노 기프티콘",
-      "region": "전국",
-      "sourceNote": "국민체육진흥공단 공식 SNS 게시 (2차 출처 확인)",
-      "title": "2026 국민체육진흥공단 SNS 만족도 조사",
-      "url": null,
-      "winners": 100
-    },
-    {
-      "addedAt": "2026-12-10",
       "announce": "2026-12-16",
       "areas": [
         "전국"
@@ -992,24 +829,6 @@
       "title": "2026 대한체육회 SNS 만족도 조사",
       "url": null,
       "winners": 200
-    },
-    {
-      "addedAt": "2026-12-10",
-      "announce": null,
-      "areas": [
-        "전국"
-      ],
-      "category": "상품권",
-      "deadline": "2026-12-11",
-      "id": "hira-value-quiz",
-      "minutes": null,
-      "org": "건강보험심사평가원",
-      "prize": "CU 편의점 금액권 5,000원권",
-      "region": "전국",
-      "sourceNote": "건강보험심사평가원 모두의 광장 공식 안내 (2차 출처 확인)",
-      "title": "건강보험심사평가원 경영가치 퀴즈",
-      "url": null,
-      "winners": 40
     },
     {
       "addedAt": "2026-12-10",
@@ -1244,7 +1063,79 @@
       "title": "영상물등급위원회 SNS 이용자 만족도 조사 EVENT",
       "url": null,
       "winners": 35
+    },
+    {
+      "addedAt": "2026-12-12",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-13",
+      "id": "incheon-imap-satisfaction",
+      "minutes": null,
+      "org": "인천광역시",
+      "prize": "커피쿠폰 5천원권",
+      "region": "전국 (아이맵 이용자 누구나)",
+      "sourceNote": "인천광역시 공지사항 (정부24 지자체 소식·공공친구 교차 확인, 포털 내 팝업 온라인 설문)",
+      "title": "인천광역시 공간정보 포털 아이맵(I-MAP) 서비스 이용 만족도 조사",
+      "url": null,
+      "winners": 50
+    },
+    {
+      "addedAt": "2026-12-12",
+      "announce": null,
+      "areas": [
+        "서울"
+      ],
+      "category": "포인트",
+      "deadline": "2026-12-13",
+      "id": "yongsan-youth-jiium",
+      "minutes": null,
+      "org": "서울특별시 용산구",
+      "prize": "네이버페이 포인트 5,000원",
+      "region": "용산 청년지음 이용자",
+      "sourceNote": "용산구청 공식 게시 직접 확인 (구글폼 링크 공식 페이지 게재, 온라인 완결)",
+      "title": "[용산 청년지음] 2026년 하반기 이용자 만족도 조사",
+      "url": "http://m.yongsan.go.kr/portal/bbs/B0000042/view.do?nttId=772996&menuNo=200229&pageUnit=10&pageIndex=1",
+      "winners": null
+    },
+    {
+      "addedAt": "2026-12-12",
+      "announce": "2026-12-18",
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-16",
+      "id": "kiet-homepage-satisfaction-2",
+      "minutes": null,
+      "org": "산업연구원(KIET)",
+      "prize": "음료 모바일쿠폰",
+      "region": "전국",
+      "sourceNote": "산업연구원 공식 설문폼 직접 확인 (기간·경품·발표일은 2차 출처 교차 확인)",
+      "title": "2026 산업연구원 홈페이지 제2차 만족도 조사",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSepWVP2pp28ewURFFATHQcGavi7hbooYWSwwS_U29jJQtJbAQ/viewform?usp=send_form",
+      "winners": 50
+    },
+    {
+      "addedAt": "2026-12-12",
+      "announce": "2026-12-17",
+      "areas": [
+        "대구"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-16",
+      "id": "daegu-donggu-sns",
+      "minutes": null,
+      "org": "대구광역시 동구청",
+      "prize": "스타벅스 커피 기프티콘",
+      "region": "전국 (대구 동구 SNS 이용자)",
+      "sourceNote": "대구 동구청 공식 SNS 게시 (2차 출처 2건 일치, 네이버폼 온라인 설문)",
+      "title": "2026 대구 동구 SNS 만족도 조사",
+      "url": null,
+      "winners": 100
     }
   ],
-  "updatedAt": "2026-12-11"
+  "updatedAt": "2026-12-12"
 }
