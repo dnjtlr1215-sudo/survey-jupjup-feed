@@ -962,24 +962,6 @@
       "areas": [
         "전국"
       ],
-      "category": "상품권",
-      "deadline": "2026-12-12",
-      "id": "mois-disaster-quiz",
-      "minutes": null,
-      "org": "행정안전부",
-      "prize": "편의점 상품권 5,000원권",
-      "region": "전국",
-      "sourceNote": "행안부 공식 퀴즈폼 직접 확인 + 정책브리핑 보도자료로 캠페인 실재 확인",
-      "title": "풍수해·지진재해보험 OX 퀴즈",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA/viewform",
-      "winners": 1000
-    },
-    {
-      "addedAt": "2026-12-11",
-      "announce": null,
-      "areas": [
-        "전국"
-      ],
       "category": "커피",
       "deadline": "2026-12-13",
       "id": "komsco-mobileid-satisfaction",
@@ -1135,7 +1117,223 @@
       "title": "2026 대구 동구 SNS 만족도 조사",
       "url": null,
       "winners": 100
+    },
+    {
+      "addedAt": "2026-12-13",
+      "announce": "2026-12-14",
+      "areas": [
+        "전국"
+      ],
+      "category": "기타",
+      "deadline": "2026-12-13",
+      "id": "nier-homepage-satisfaction",
+      "minutes": 7,
+      "org": "국립환경과학원",
+      "prize": "기프티콘",
+      "region": "전국",
+      "sourceNote": "국립환경과학원 공식 공지 (2차 출처 다건 일치, 네이버폼 온라인 설문)",
+      "title": "2026년 국립환경과학원 대표홈페이지 서비스 만족도 조사",
+      "url": null,
+      "winners": 50
+    },
+    {
+      "addedAt": "2026-12-13",
+      "announce": "2026-12-18",
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2026-12-13",
+      "id": "koem-sns-satisfaction",
+      "minutes": null,
+      "org": "해양환경공단",
+      "prize": "GS25 기프티콘 5,000원권",
+      "region": "전국",
+      "sourceNote": "해양환경공단 공식 인스타그램 게시 (2차 출처 확인, 네이버폼 온라인 설문)",
+      "title": "해양환경공단 하반기 SNS 만족도 조사 이벤트",
+      "url": "https://www.instagram.com/p/Dgeb9YRktie/",
+      "winners": 80
+    },
+    {
+      "addedAt": "2026-12-13",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "포인트",
+      "deadline": "2026-12-13",
+      "id": "ksif-website-satisfaction",
+      "minutes": null,
+      "org": "세종학당재단",
+      "prize": "네이버페이 1만원 또는 아마존 기프트카드 $10",
+      "region": "전국 (누리집 이용자 누구나)",
+      "sourceNote": "세종학당재단 공식 안내 (2차 출처 확인, 온라인 설문)",
+      "title": "2026 세종학당재단 누리집 사용자 만족도 조사",
+      "url": null,
+      "winners": 20
+    },
+    {
+      "addedAt": "2026-12-13",
+      "announce": "2026-12-23",
+      "areas": [
+        "경기"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-13",
+      "id": "anyang-top10-news-2026",
+      "minutes": null,
+      "org": "안양시",
+      "prize": "메가커피 기프티콘",
+      "region": "누구나 (안양시 정책 관심 시민)",
+      "sourceNote": "안양시 공식 안내 (언론 보도 확인, 온라인 투표)",
+      "title": "2026년 시민이 뽑은 안양시 10대 뉴스 투표",
+      "url": null,
+      "winners": 50
+    },
+    {
+      "addedAt": "2026-12-13",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "포인트",
+      "deadline": "2026-12-14",
+      "id": "koem-homepage-satisfaction",
+      "minutes": null,
+      "org": "해양환경공단",
+      "prize": "네이버페이 포인트 쿠폰 5,000원",
+      "region": "전국",
+      "sourceNote": "해양환경공단 공식 안내 (2차 출처 확인, 온라인 설문)",
+      "title": "2026 해양환경공단 홈페이지 이용자 만족도 조사",
+      "url": null,
+      "winners": 100
+    },
+    {
+      "addedAt": "2026-12-13",
+      "announce": "2026-12-16",
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2026-12-14",
+      "id": "gangbuk-sns-satisfaction",
+      "minutes": 3,
+      "org": "서울특별시 강북구",
+      "prize": "모바일 상품권 1만원권",
+      "region": "전국",
+      "sourceNote": "강북구청 공식 인스타그램 게시 (2차 출처 확인, 온라인 설문)",
+      "title": "2026년 강북구 유튜브·SNS 만족도 조사",
+      "url": "https://www.instagram.com/p/DgxihStxYPN/",
+      "winners": 200
+    },
+    {
+      "addedAt": "2026-12-13",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-14",
+      "id": "arko-sns-satisfaction",
+      "minutes": null,
+      "org": "한국문화예술위원회",
+      "prize": "투썸플레이스 아메리카노(R) 선착순 150명·올리브영 기프트카드 1만원권 추첨 26명",
+      "region": "전국 (아르코 SNS 이용자)",
+      "sourceNote": "한국문화예술위원회 공식 인스타그램 게시 (2차 출처 확인, 온라인 설문)",
+      "title": "아르코 SNS 이용자 만족도 조사",
+      "url": "https://www.instagram.com/p/DgZm9xYmRgw/",
+      "winners": 176
+    },
+    {
+      "addedAt": "2026-12-13",
+      "announce": null,
+      "areas": [
+        "부산"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-15",
+      "id": "bisco-sns-satisfaction",
+      "minutes": null,
+      "org": "부산시설공단",
+      "prize": "커피·디저트 모바일 상품권 15,000원 상당",
+      "region": "부산 (공단 SNS 이용자·시민 누구나)",
+      "sourceNote": "부산시설공단 공식 안내 (언론 보도 2건 확인, 네이버폼 온라인 설문)",
+      "title": "부산시설공단 SNS 고객 반응조사",
+      "url": null,
+      "winners": 100
+    },
+    {
+      "addedAt": "2026-12-13",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-16",
+      "id": "tp-satisfaction-2026",
+      "minutes": null,
+      "org": "사립학교교직원연금공단(사학연금)",
+      "prize": "투썸플레이스 아이스 아메리카노 R 기프티콘",
+      "region": "전국",
+      "sourceNote": "사학연금 공식 SNS 게시 (2차 출처 확인, 온라인 설문)",
+      "title": "2026년도 홍보성과측정 종합 설문조사 이벤트",
+      "url": null,
+      "winners": 300
+    },
+    {
+      "addedAt": "2026-12-13",
+      "announce": "2026-12-21",
+      "areas": [
+        "경기"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-16",
+      "id": "bucheon-newyear-slogan-2027",
+      "minutes": 3,
+      "org": "부천시",
+      "prize": "음료쿠폰 1만원권",
+      "region": "부천시민",
+      "sourceNote": "부천시 공식 안내 (국민생각함·2차 출처 확인, 네이버폼 온라인 설문)",
+      "title": "2027년 부천시 신년화두 사자성어 설문조사",
+      "url": null,
+      "winners": 50
+    },
+    {
+      "addedAt": "2026-12-13",
+      "announce": "2026-12-23",
+      "areas": [
+        "서울"
+      ],
+      "category": "상품권",
+      "deadline": "2026-12-18",
+      "id": "seodaemun-top10-news-2026",
+      "minutes": null,
+      "org": "서울특별시 서대문구",
+      "prize": "모바일 상품권 1만원",
+      "region": "누구나 (서대문구 주민 투표)",
+      "sourceNote": "서대문구청 공식 공지 (엠보팅 온라인 투표, 2차 출처로 공식 링크 확인)",
+      "title": "2026년 서대문구 10대 뉴스 온라인 투표",
+      "url": "https://www.sdm.go.kr/news/news/notice.do?mode=view&sdmBoardSeq=318435",
+      "winners": 200
+    },
+    {
+      "addedAt": "2026-12-13",
+      "announce": "2026-12-24",
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2026-12-18",
+      "id": "kwwa-sns-satisfaction",
+      "minutes": null,
+      "org": "한국상하수도협회",
+      "prize": "배달의민족 모바일 상품권 5,000원권",
+      "region": "전국 (협회 SNS 이용자)",
+      "sourceNote": "한국상하수도협회 공식 인스타그램 게시 (2차 출처 확인, 온라인 설문)",
+      "title": "2026 한국상하수도협회 하반기 SNS 채널 이용자 만족도 조사 EVENT",
+      "url": "https://www.instagram.com/p/DgWcjHekzLn/",
+      "winners": 50
     }
   ],
-  "updatedAt": "2026-12-12"
+  "updatedAt": "2026-12-13"
 }
