@@ -37,24 +37,6 @@
       "winners": 100
     },
     {
-      "addedAt": "2026-11-30",
-      "announce": null,
-      "areas": [
-        "전국"
-      ],
-      "category": "기타",
-      "deadline": "2026-12-17",
-      "id": "seoul-ecommerce-survey",
-      "minutes": null,
-      "org": "서울시전자상거래센터",
-      "prize": "모바일 기프티콘",
-      "region": "전국 (홈페이지 이용자)",
-      "sourceNote": "서울시전자상거래센터 공식 인스타그램 게시 (인원 미기재)",
-      "title": "이용만족도 조사",
-      "url": null,
-      "winners": null
-    },
-    {
       "addedAt": "2026-12-01",
       "announce": null,
       "areas": [
@@ -603,42 +585,6 @@
         "전국"
       ],
       "category": "상품권",
-      "deadline": "2026-12-17",
-      "id": "acrc-homepage-satisfaction",
-      "minutes": null,
-      "org": "국민권익위원회",
-      "prize": "모바일 상품권 5,000원 상당",
-      "region": "전국 (대표 홈페이지 이용자)",
-      "sourceNote": "국민권익위원회 공식 설문 페이지 (기간·경품 2차 출처 대조, 온라인 설문)",
-      "title": "2026년 대표 홈페이지 이용자 만족도 조사",
-      "url": "https://www.acrc.go.kr/survey/surveyVote.es?qsnId=202600006",
-      "winners": 50
-    },
-    {
-      "addedAt": "2026-12-15",
-      "announce": null,
-      "areas": [
-        "전국"
-      ],
-      "category": "기타",
-      "deadline": "2026-12-17",
-      "id": "tax-tribunal-best-case-vote",
-      "minutes": null,
-      "org": "조세심판원",
-      "prize": "네이버페이 1만원권 100명·교보문고 기프트카드 5만원권 10명·50만원 상당 상품권 1명",
-      "region": "전국",
-      "sourceNote": "조세심판원 공식 안내 (2차 출처 2건 일치, 온라인 투표)",
-      "title": "2026년 우수심판례 대국민 투표",
-      "url": null,
-      "winners": 111
-    },
-    {
-      "addedAt": "2026-12-15",
-      "announce": null,
-      "areas": [
-        "전국"
-      ],
-      "category": "상품권",
       "deadline": "2026-12-18",
       "id": "kofice-homepage-satisfaction",
       "minutes": null,
@@ -908,42 +854,6 @@
     },
     {
       "addedAt": "2026-12-17",
-      "announce": null,
-      "areas": [
-        "전국"
-      ],
-      "category": "상품권",
-      "deadline": "2026-12-17",
-      "id": "hf-regulation-satisfaction",
-      "minutes": null,
-      "org": "한국주택금융공사",
-      "prize": "편의점 모바일 상품권 3,000원권",
-      "region": "전국",
-      "sourceNote": "공식 SNS 게시 (2차 출처 2건 일치, 온라인 설문)",
-      "title": "2026 규제개선 국민 만족도 조사",
-      "url": null,
-      "winners": 300
-    },
-    {
-      "addedAt": "2026-12-17",
-      "announce": "2026-12-22",
-      "areas": [
-        "서울"
-      ],
-      "category": "상품권",
-      "deadline": "2026-12-17",
-      "id": "dongjak-sns-survey",
-      "minutes": null,
-      "org": "서울특별시 동작구",
-      "prize": "CU 모바일 상품권 5,000원권 45명·투썸플레이스 모바일 금액권 5,000원권 15명",
-      "region": "서울 동작구 (공식 SNS 구독자)",
-      "sourceNote": "동작구청 공식 SNS 안내 (2차 출처 2건 일치, 네이버폼 온라인 설문)",
-      "title": "동작구 공식 SNS 이용 현황 설문 이벤트",
-      "url": null,
-      "winners": 60
-    },
-    {
-      "addedAt": "2026-12-17",
       "announce": "2026-12-21",
       "areas": [
         "전국"
@@ -1033,7 +943,133 @@
       "title": "2026 순천시 SNS 공식채널 만족도 조사",
       "url": null,
       "winners": 250
+    },
+    {
+      "addedAt": "2026-12-18",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "포인트",
+      "deadline": "2026-12-22",
+      "id": "koreg-sns-satisfaction",
+      "minutes": null,
+      "org": "신용보증재단중앙회",
+      "prize": "네이버페이 포인트 10,000원",
+      "region": "전국 (SNS 이용자)",
+      "sourceNote": "신용보증재단중앙회 공식 인스타그램 게시 직접 확인 (팔로우 인증+온라인 설문)",
+      "title": "2026 신용보증재단중앙회 SNS 만족도조사 이벤트",
+      "url": "https://www.instagram.com/p/Dg9QhcxC6JU/",
+      "winners": 500
+    },
+    {
+      "addedAt": "2026-12-18",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2026-12-31",
+      "id": "airkorea-satisfaction",
+      "minutes": null,
+      "org": "에어코리아 (한국환경공단)",
+      "prize": "GS25 5,000원권",
+      "region": "전국",
+      "sourceNote": "에어코리아 공식 설문 페이지 직접 확인 (기간 2차 출처 대조, 온라인 설문)",
+      "title": "2026 에어코리아 고객만족도 조사",
+      "url": "https://airkorea.or.kr/web/eventPopup",
+      "winners": 200
+    },
+    {
+      "addedAt": "2026-12-18",
+      "announce": "2026-12-23",
+      "areas": [
+        "전국"
+      ],
+      "category": "포인트",
+      "deadline": "2026-12-20",
+      "id": "lh-sns-opinion",
+      "minutes": null,
+      "org": "한국토지주택공사(LH)",
+      "prize": "네이버페이 포인트 1만원권",
+      "region": "전국 (SNS 이용자)",
+      "sourceNote": "LH 공식 인스타그램 게시 직접 확인 (댓글+구글폼 온라인 참여)",
+      "title": "2026년 LH SNS, 어땠나요?",
+      "url": "https://www.instagram.com/p/DguGsh6GCqI/",
+      "winners": 30
+    },
+    {
+      "addedAt": "2026-12-18",
+      "announce": "2026-12-28",
+      "areas": [
+        "경기"
+      ],
+      "category": "포인트",
+      "deadline": "2026-12-21",
+      "id": "gunpo-top10-news-2026",
+      "minutes": null,
+      "org": "군포시",
+      "prize": "네이버페이 포인트 3천원권",
+      "region": "군포시 (공식 SNS 팔로워)",
+      "sourceNote": "군포시 공식 인스타그램 게시 직접 확인 (온라인 투표 설문, 발표일 2차 출처 대조)",
+      "title": "2026 군포시 10대 뉴스 선정 이벤트",
+      "url": "https://www.instagram.com/p/Dg8ykZLsCao/",
+      "winners": 100
+    },
+    {
+      "addedAt": "2026-12-18",
+      "announce": "2026-12-21",
+      "areas": [
+        "경기"
+      ],
+      "category": "포인트",
+      "deadline": "2026-12-20",
+      "id": "anseong-top10-news-2026",
+      "minutes": null,
+      "org": "안성시",
+      "prize": "네이버페이 1만원권",
+      "region": "누구나 (안성시 공식 SNS)",
+      "sourceNote": "안성시 공식 발표 언론 보도 다수 확인 (공식 SNS QR 온라인 투표)",
+      "title": "2026년 안성을 빛낸 10대 뉴스 온라인 투표",
+      "url": null,
+      "winners": 100
+    },
+    {
+      "addedAt": "2026-12-18",
+      "announce": "2026-12-23",
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-20",
+      "id": "nids-sns-satisfaction",
+      "minutes": null,
+      "org": "한국의료기기안전정보원",
+      "prize": "투썸플레이스 아메리카노 모바일 교환권",
+      "region": "전국 (SNS 이용자 누구나)",
+      "sourceNote": "공식 인스타그램 안내 (2차 출처 2건 일치, 팔로우 인증+온라인 설문)",
+      "title": "2026 한국의료기기안전정보원 SNS 만족도 조사",
+      "url": null,
+      "winners": 200
+    },
+    {
+      "addedAt": "2026-12-18",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-22",
+      "id": "independence-hall-homepage-satisfaction",
+      "minutes": null,
+      "org": "독립기념관",
+      "prize": "커피 모바일 기프티콘",
+      "region": "전국 (홈페이지 이용자)",
+      "sourceNote": "공식 이벤트 게시 안내 (2차 출처 2건 일치, 네이버폼 온라인 설문+참여완료 댓글)",
+      "title": "독립기념관 홈페이지 만족도 조사 이벤트",
+      "url": null,
+      "winners": 300
     }
   ],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-18"
 }
