@@ -1177,7 +1177,277 @@
       "title": "충무로프렌즈 출시 기념 '이순신·고복희 삼행시 짓기'",
       "url": null,
       "winners": 500
+    },
+    {
+      "addedAt": "2026-12-20",
+      "announce": "2026-12-23",
+      "areas": [
+        "전국"
+      ],
+      "category": "포인트",
+      "deadline": "2026-12-20",
+      "id": "gyeongnam-edu-keyword",
+      "minutes": null,
+      "org": "경상남도교육청",
+      "prize": "네이버페이 1만원권",
+      "region": "전국 (경남교육청 SNS 이용자)",
+      "sourceNote": "공식 인스타그램 안내 (2차 출처 확인, 팔로우·좋아요·댓글 인증 구글폼 온라인 참여)",
+      "title": "경남교육청 SNS 게시글 속 키워드를 찾아라 이벤트",
+      "url": "https://www.instagram.com/p/DgoMqnwj4yd/",
+      "winners": 240
+    },
+    {
+      "addedAt": "2026-12-20",
+      "announce": "2026-12-22",
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-20",
+      "id": "goyang-gipa-sns-satisfaction",
+      "minutes": null,
+      "org": "고양산업진흥원",
+      "prize": "투썸플레이스 스초생 3명·메가MGC커피 아이스 아메리카노 90명",
+      "region": "전국 (SNS 이용자)",
+      "sourceNote": "공식 SNS 이벤트 안내 (2차 출처 다수 일치, 네이버폼 온라인 설문+인증)",
+      "title": "2026 고양산업진흥원 SNS 만족도 조사 이벤트",
+      "url": null,
+      "winners": 93
+    },
+    {
+      "addedAt": "2026-12-20",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2026-12-20",
+      "id": "korail-tourism-sns-satisfaction",
+      "minutes": null,
+      "org": "코레일관광네트웍스",
+      "prize": "모바일 상품권 1만원권",
+      "region": "전국 (SNS 이용자)",
+      "sourceNote": "공식 SNS 안내 (2차 출처 확인, 네이버폼 온라인 설문)",
+      "title": "코레일관광네트웍스 SNS 만족도 조사",
+      "url": null,
+      "winners": 100
+    },
+    {
+      "addedAt": "2026-12-20",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-21",
+      "id": "customs-self-eval-2026",
+      "minutes": 3,
+      "org": "관세청",
+      "prize": "커피 쿠폰",
+      "region": "전국",
+      "sourceNote": "모두의 광장 국민심사 안내 (2차 출처 다수 일치, 온라인 투표)",
+      "title": "2026년 관세청 자체평가 과제 국민체감도 평가",
+      "url": null,
+      "winners": 50
+    },
+    {
+      "addedAt": "2026-12-20",
+      "announce": "2026-12-23",
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-21",
+      "id": "gg-agri-top10-survey",
+      "minutes": null,
+      "org": "경기도농수산진흥원",
+      "prize": "메가MGC커피 아메리카노",
+      "region": "전국 (SNS 이용자)",
+      "sourceNote": "공식 인스타그램 게시 안내 (2차 출처 다수 일치, 온라인 설문)",
+      "title": "2026 경기도농수산진흥원 10대 사업 설문조사 EVENT",
+      "url": "https://www.instagram.com/p/Dg9PvEdgT1Y/",
+      "winners": 50
+    },
+    {
+      "addedAt": "2026-12-20",
+      "announce": "2026-12-24",
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2026-12-21",
+      "id": "namwon-ic-name-survey",
+      "minutes": null,
+      "org": "남원시",
+      "prize": "다이소 모바일 금액권 5천원권 55명·메가커피 HOT 아메리카노 100명",
+      "region": "전국 (타지역 선택 가능)",
+      "sourceNote": "공식 구글폼 설문 (2차 출처 다수 일치, 온라인 설문)",
+      "title": "남원 IC 명칭 변경 시민 의견 수렴",
+      "url": "https://forms.gle/Mt7CiS7qb9GdoqcT9",
+      "winners": 155
+    },
+    {
+      "addedAt": "2026-12-20",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-21",
+      "id": "incheon-council-comment",
+      "minutes": null,
+      "org": "인천광역시의회",
+      "prize": "다이소 모바일 금액권 1만원 3명·메가커피 HOT 아메리카노 20명",
+      "region": "전국 (누구나)",
+      "sourceNote": "인천광역시의회 공식 게시 직접 확인 (유튜브 댓글 온라인 참여)",
+      "title": "[#댓글이벤트] 평범한 하루는 어떻게 지켜질까요?",
+      "url": "https://www.icouncil.go.kr/committee/bbs/bbsMsgDetail.do?msg_seq=1640&bgcd=committee&bcd=active&pgdiv=site2&cmcode=C805",
+      "winners": 23
+    },
+    {
+      "addedAt": "2026-12-20",
+      "announce": "2026-12-24",
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2026-12-22",
+      "id": "earthquake-safety-quiz-dec",
+      "minutes": null,
+      "org": "행정안전부 지진안전 누리집",
+      "prize": "모바일 상품권 5,000원권",
+      "region": "전국",
+      "sourceNote": "지진안전 누리집 이벤트 게시 안내 (2차 출처 다수 일치, 구글폼 온라인 퀴즈)",
+      "title": "2026 지진안전 누리집 12월 퀴즈 EVENT",
+      "url": null,
+      "winners": 30
+    },
+    {
+      "addedAt": "2026-12-20",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2026-12-23",
+      "id": "kca-policy-feel-survey",
+      "minutes": null,
+      "org": "한국소비자원",
+      "prize": "디지털 온누리상품권 2만원권",
+      "region": "전국 (관심 있는 국민 누구나)",
+      "sourceNote": "한국소비자원 공식 공지 직접 확인 (온라인 설문 링크)",
+      "title": "2026년 한국소비자원 국정과제 국민체감도 설문조사",
+      "url": "https://www.kca.go.kr/home/sub.do?menukey=4003&mode=view&no=1004602493",
+      "winners": 50
+    },
+    {
+      "addedAt": "2026-12-20",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2026-12-24",
+      "id": "korad-sns-satisfaction",
+      "minutes": null,
+      "org": "한국원자력환경공단(KORAD)",
+      "prize": "1만원 상당 모바일 기프티콘",
+      "region": "전국 (SNS 이용자)",
+      "sourceNote": "공식 인스타그램 안내 (2차 출처 다수 일치, 온라인 설문)",
+      "title": "2026 KORAD SNS 만족도조사 이벤트",
+      "url": "https://www.instagram.com/p/DhFRj5VCbQB/",
+      "winners": 40
+    },
+    {
+      "addedAt": "2026-12-20",
+      "announce": "2026-12-29",
+      "areas": [
+        "전국"
+      ],
+      "category": "포인트",
+      "deadline": "2026-12-25",
+      "id": "gwangju-city-mgmt-sns-satisfaction",
+      "minutes": null,
+      "org": "광주도시관리공사",
+      "prize": "네이버페이 상품권 10,000원권",
+      "region": "전국 (SNS 이용자)",
+      "sourceNote": "공식 인스타그램 안내 (2차 출처 확인, 구글폼 온라인 설문)",
+      "title": "광주도시관리공사 SNS 만족도 조사 EVENT",
+      "url": "https://www.instagram.com/p/DhEvFYsRzVg/",
+      "winners": 20
+    },
+    {
+      "addedAt": "2026-12-20",
+      "announce": "2026-12-30",
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-27",
+      "id": "visit-gangwon-sns-satisfaction",
+      "minutes": null,
+      "org": "강원관광재단 (비짓강원)",
+      "prize": "투썸플레이스 아메리카노",
+      "region": "전국 (SNS 이용자)",
+      "sourceNote": "공식 SNS 안내 (2차 출처 확인, 네이버폼 온라인 설문)",
+      "title": "2026 비짓강원 SNS 만족도 설문조사",
+      "url": null,
+      "winners": 20
+    },
+    {
+      "addedAt": "2026-12-20",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2026-12-27",
+      "id": "one-window-homepage-satisfaction",
+      "minutes": null,
+      "org": "한국지능정보사회진흥원 (원-윈도우)",
+      "prize": "모바일 상품권 5,000원 상당",
+      "region": "전국 (원-윈도우 이용자)",
+      "sourceNote": "모두의 광장 공식 설문 안내 (2차 출처 다수 일치, 온라인 설문)",
+      "title": "국가통합데이터플랫폼(원-윈도우) 홈페이지 만족도 설문조사",
+      "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=ccebaa36cd5f4636a2c7e82a4d7f9714",
+      "winners": 100
+    },
+    {
+      "addedAt": "2026-12-20",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-31",
+      "id": "busan-port-homepage-satisfaction",
+      "minutes": null,
+      "org": "부산항만공사",
+      "prize": "모바일 커피쿠폰",
+      "region": "전국 (홈페이지 이용자)",
+      "sourceNote": "공식 구글폼 설문 직접 확인 (온라인 설문)",
+      "title": "2026년 부산항만공사 홈페이지 만족도 조사",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeQHo_4l-rV6SpZt-csTup9-B1n0EzGGYa05wWwxgY1FrVbdw/viewform?usp=send_form",
+      "winners": 20
+    },
+    {
+      "addedAt": "2026-12-20",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-31",
+      "id": "korail-best-service-vote",
+      "minutes": null,
+      "org": "한국철도공사(코레일)",
+      "prize": "아메리카노 모바일 쿠폰",
+      "region": "전국",
+      "sourceNote": "코레일 공식 발표 언론 보도 다수 확인 (홈페이지·앱 온라인 투표)",
+      "title": "2026년 베스트 서비스 국민투표",
+      "url": null,
+      "winners": 500
     }
   ],
-  "updatedAt": "2026-12-19"
+  "updatedAt": "2026-12-20"
 }
