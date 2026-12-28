@@ -1,24 +1,6 @@
 {
   "surveys": [
     {
-      "addedAt": "2026-12-01",
-      "announce": null,
-      "areas": [
-        "전국"
-      ],
-      "category": "포인트",
-      "deadline": "2026-12-28",
-      "id": "ebs-satisfaction",
-      "minutes": null,
-      "org": "EBS(한국교육방송공사)",
-      "prize": "네이버페이 포인트 쿠폰 5,000원",
-      "region": "전국",
-      "sourceNote": "EBS 공식 이벤트 페이지 (발표일 페이지 표기 오류로 미기재)",
-      "title": "2026 EBS 고객만족도 설문조사",
-      "url": "https://www.ebs.co.kr/customer/service/event/progressionofevent/1354589277556",
-      "winners": 400
-    },
-    {
       "addedAt": "2026-12-06",
       "announce": "2027-01-13",
       "areas": [
@@ -35,24 +17,6 @@
       "title": "여수시 생활문화센터 설문조사",
       "url": "https://yeosu.go.kr/www/govt/news/notice?idx=585466&mode=view",
       "winners": 66
-    },
-    {
-      "addedAt": "2026-12-09",
-      "announce": "2026-12-29",
-      "areas": [
-        "전국"
-      ],
-      "category": "커피",
-      "deadline": "2026-12-28",
-      "id": "seoul-datahub-satisfaction",
-      "minutes": null,
-      "org": "서울특별시 데이터전략과",
-      "prize": "스타벅스 e카드 교환권 5만원권 3명·스타벅스 아메리카노 30명",
-      "region": "전국 (서울 데이터 허브 이용자)",
-      "sourceNote": "서울특별시 공식 뉴스 직접 확인",
-      "title": "서울 데이터 허브 이용 만족도 조사",
-      "url": "https://news.seoul.go.kr/gov/archives/573585",
-      "winners": 33
     },
     {
       "addedAt": "2026-12-14",
@@ -107,24 +71,6 @@
       "title": "2026 에어코리아 고객만족도 조사",
       "url": "https://airkorea.or.kr/web/eventPopup",
       "winners": 200
-    },
-    {
-      "addedAt": "2026-12-19",
-      "announce": "2026-12-30",
-      "areas": [
-        "전국"
-      ],
-      "category": "커피",
-      "deadline": "2026-12-28",
-      "id": "honam-bio-sns-satisfaction",
-      "minutes": null,
-      "org": "국립호남권생물자원관",
-      "prize": "메가커피 HOT 아메리카노",
-      "region": "전국 (SNS 이용자)",
-      "sourceNote": "공식 SNS 이벤트 안내 (2차 출처 다수 일치, 네이버폼 온라인 설문)",
-      "title": "2026 국립호남권생물자원관 SNS 만족도 조사 EVENT",
-      "url": null,
-      "winners": 50
     },
     {
       "addedAt": "2026-12-19",
@@ -290,24 +236,6 @@
     },
     {
       "addedAt": "2026-12-22",
-      "announce": "2026-12-30",
-      "areas": [
-        "전국"
-      ],
-      "category": "포인트",
-      "deadline": "2026-12-28",
-      "id": "fine-dust-sns-satisfaction",
-      "minutes": null,
-      "org": "국가미세먼지정보센터",
-      "prize": "네이버페이 상품권 5,000원권",
-      "region": "전국 (SNS 이용자)",
-      "sourceNote": "공식 인스타그램 안내 (2차 출처 다수 일치, 온라인 설문)",
-      "title": "2026 SNS 만족도 조사 이벤트",
-      "url": "https://www.instagram.com/p/DhMeEVkS3Wr/",
-      "winners": 20
-    },
-    {
-      "addedAt": "2026-12-22",
       "announce": null,
       "areas": [
         "전국"
@@ -418,24 +346,6 @@
       "addedAt": "2026-12-24",
       "announce": null,
       "areas": [
-        "서울"
-      ],
-      "category": "커피",
-      "deadline": "2026-12-28",
-      "id": "hotdul-seoul-sports-satisfaction",
-      "minutes": null,
-      "org": "서울특별시 (핫둘핫둘서울)",
-      "prize": "모바일 커피 쿠폰",
-      "region": "서울 (생활체육포털 이용자)",
-      "sourceNote": "서울시 생활체육포털 공식 공지 직접 확인 (구글폼 온라인 설문)",
-      "title": "핫둘핫둘서울 생활체육포털 만족도조사 이벤트",
-      "url": "https://sports.seoul.go.kr/main/board/1/8419/board_view.do",
-      "winners": 50
-    },
-    {
-      "addedAt": "2026-12-24",
-      "announce": null,
-      "areas": [
         "전국"
       ],
       "category": "상품권",
@@ -467,24 +377,6 @@
       "title": "커리어넷 보안 O/X 퀴즈",
       "url": null,
       "winners": 100
-    },
-    {
-      "addedAt": "2026-12-25",
-      "announce": "2026-12-31",
-      "areas": [
-        "전국"
-      ],
-      "category": "상품권",
-      "deadline": "2026-12-28",
-      "id": "ggcf-sns-satisfaction",
-      "minutes": null,
-      "org": "경기문화재단",
-      "prize": "GS25 모바일 상품권 2,000원권",
-      "region": "전국 (고객소통채널 이용자)",
-      "sourceNote": "공식 안내 보도 확인 (온라인 만족도 조사 양식)",
-      "title": "2026 경기문화재단 SNS 콘텐츠 만족도 조사",
-      "url": null,
-      "winners": 300
     },
     {
       "addedAt": "2026-12-25",
@@ -539,24 +431,6 @@
       "title": "월간 [통상] 12월 퀴즈 이벤트",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR-AeHGpK2WkqHhEvIYTkGw/viewform?usp=send_form",
       "winners": 10
-    },
-    {
-      "addedAt": "2026-12-26",
-      "announce": "2026-12-31",
-      "areas": [
-        "전국"
-      ],
-      "category": "포인트",
-      "deadline": "2026-12-28",
-      "id": "busan-tp-beis-comment",
-      "minutes": null,
-      "org": "부산테크노파크",
-      "prize": "네이버페이 5천원권",
-      "region": "전국",
-      "sourceNote": "공식 인스타그램 안내 (2차 출처 확인, BEIS 검색 후 온라인 댓글)",
-      "title": "BEIS 연구장비 찾기 댓글 이벤트",
-      "url": "https://www.instagram.com/p/Dg87sLaD130/",
-      "winners": 100
     },
     {
       "addedAt": "2026-12-26",
@@ -776,24 +650,6 @@
     },
     {
       "addedAt": "2026-12-28",
-      "announce": "2026-12-29",
-      "areas": [
-        "서울"
-      ],
-      "category": "상품권",
-      "deadline": "2026-12-28",
-      "id": "seoul-spc-elder-video-quiz",
-      "minutes": null,
-      "org": "서울시자살예방센터",
-      "prize": "다이소 5,000원 기프티콘",
-      "region": "서울시민 및 노년 유관기관 종사자",
-      "sourceNote": "서울시자살예방센터 공식 공지 직접 확인 (영상 시청+온라인 퀴즈)",
-      "title": "노년 자살예방 영상 「내 일상의 따뜻한 연결」 온라인 캠페인",
-      "url": "https://seoulspc.or.kr/%ec%b0%b8%ec%97%ac-%ec%9d%b4%eb%b2%a4%ed%8a%b8-%eb%85%b8%eb%85%84-%ec%9e%90%ec%82%b4%ec%98%88%eb%b0%a9-%ec%98%81%ec%83%81-%e3%80%8c%eb%82%b4-%ec%9d%bc%ec%83%81%ec%9d%98-%eb%94%b0%eb%9c%bb%ed%95%9c/",
-      "winners": 300
-    },
-    {
-      "addedAt": "2026-12-28",
       "announce": null,
       "areas": [
         "전국"
@@ -917,7 +773,151 @@
       "title": "2026 하반기 42경산 SNS 만족도 조사",
       "url": null,
       "winners": 20
+    },
+    {
+      "addedAt": "2026-12-29",
+      "announce": "2026-12-30",
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-29",
+      "id": "koem-edu-center-satisfaction",
+      "minutes": 6,
+      "org": "해양환경공단",
+      "prize": "커피 쿠폰 90명·우수 의견 케이크 쿠폰 10명",
+      "region": "전국 (교육센터 이용자·미이용자 응답 가능)",
+      "sourceNote": "공식 네이버폼 설문 안내 (2차 출처 다수 일치, 온라인 설문)",
+      "title": "국가해양환경 온라인 교육센터 이용만족도 및 교육과정 설문조사",
+      "url": null,
+      "winners": 100
+    },
+    {
+      "addedAt": "2026-12-29",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-31",
+      "id": "kotsa-ts-magazine-satisfaction",
+      "minutes": null,
+      "org": "한국교통안전공단",
+      "prize": "커피 교환권",
+      "region": "전국",
+      "sourceNote": "공식 안내 (2차 출처 다수 일치, 구글폼 온라인 설문)",
+      "title": "TS매거진 2026년 하반기 만족도 조사",
+      "url": null,
+      "winners": 50
+    },
+    {
+      "addedAt": "2026-12-29",
+      "announce": "2027-01-04",
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-31",
+      "id": "uniplus-homepage-satisfaction",
+      "minutes": null,
+      "org": "통일플러스센터",
+      "prize": "스타벅스 아메리카노(Tall) 모바일 상품권",
+      "region": "전국 (홈페이지 이용자)",
+      "sourceNote": "공식 홈페이지 안내 (2차 출처 다수 일치, 온라인 설문)",
+      "title": "통일플러스센터 홈페이지 2026년도 만족도 설문조사",
+      "url": null,
+      "winners": 50
+    },
+    {
+      "addedAt": "2026-12-29",
+      "announce": "2027-01-14",
+      "areas": [
+        "전국"
+      ],
+      "category": "포인트",
+      "deadline": "2027-01-07",
+      "id": "kigam-newsletter-sns-satisfaction",
+      "minutes": null,
+      "org": "한국지질자원연구원(KIGAM)",
+      "prize": "네이버페이 1만원권",
+      "region": "전국",
+      "sourceNote": "공식 이벤트 안내 (2차 출처 다수 일치, 네이버폼 온라인 설문)",
+      "title": "e-소식지 《지질자원사람》 및 공식 SNS 채널 만족도조사",
+      "url": null,
+      "winners": 30
+    },
+    {
+      "addedAt": "2026-12-29",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2027-01-08",
+      "id": "hug-vision-awareness-survey",
+      "minutes": null,
+      "org": "주택도시보증공사(HUG)",
+      "prize": "스타벅스 아메리카노 Tall",
+      "region": "전국",
+      "sourceNote": "공식 구글폼 설문 안내 (2차 출처 확인, 온라인 설문·발표 2027년 1월 중)",
+      "title": "HUG 대국민 비전·전략 인지도 설문조사",
+      "url": null,
+      "winners": 50
+    },
+    {
+      "addedAt": "2026-12-29",
+      "announce": "2027-01-15",
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2027-01-08",
+      "id": "koagi-webzine-satisfaction",
+      "minutes": null,
+      "org": "한국수목원정원관리원",
+      "prize": "투썸플레이스 아메리카노 기프티콘",
+      "region": "전국 (웹진 독자)",
+      "sourceNote": "공식 웹진 이벤트 안내 (2차 출처 다수 일치, 구글폼 온라인 설문)",
+      "title": "한수정 사보 2026년 가을·겨울호 만족도 조사",
+      "url": null,
+      "winners": 20
+    },
+    {
+      "addedAt": "2026-12-29",
+      "announce": "2027-01-13",
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2027-01-10",
+      "id": "mmca-exhibition-awards",
+      "minutes": null,
+      "org": "국립현대미술관",
+      "prize": "다이소 모바일 금액권 3,000원권",
+      "region": "전국",
+      "sourceNote": "국립현대미술관 공식 뉴스레터 페이지 직접 확인 (네이버폼 온라인 투표)",
+      "title": "2026 나만의 전시 어워즈",
+      "url": "https://www.mmca.go.kr/artResearch/newsLetterInfo.do?nlId=202612110001503",
+      "winners": 100
+    },
+    {
+      "addedAt": "2026-12-29",
+      "announce": "2027-01-25",
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2027-01-22",
+      "id": "i815-webzine-winter-quiz",
+      "minutes": null,
+      "org": "독립기념관",
+      "prize": "커피 기프티콘",
+      "region": "전국",
+      "sourceNote": "공식 웹진 이벤트 안내 (2차 출처 다수 일치, 온라인 퀴즈)",
+      "title": "웹진 2026 Vol.442 겨울호 — 독립 타임라인을 맞혀라!",
+      "url": null,
+      "winners": 10
     }
   ],
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-29"
 }
