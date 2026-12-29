@@ -200,24 +200,6 @@
     },
     {
       "addedAt": "2026-12-21",
-      "announce": "2026-12-31",
-      "areas": [
-        "전국"
-      ],
-      "category": "상품권",
-      "deadline": "2026-12-29",
-      "id": "lhqs-sns-survey",
-      "minutes": null,
-      "org": "가축위생방역지원본부",
-      "prize": "배달의민족 상품권 2만원권",
-      "region": "전국 (SNS 이용자)",
-      "sourceNote": "공식 인스타그램 안내 (2차 출처 확인, 팔로우 인증+온라인 설문)",
-      "title": "SNS 설문조사 이벤트",
-      "url": "https://www.instagram.com/p/Dg6RHp8BfKA/",
-      "winners": 12
-    },
-    {
-      "addedAt": "2026-12-21",
       "announce": "2027-01-05",
       "areas": [
         "충남"
@@ -307,24 +289,6 @@
       "winners": 50
     },
     {
-      "addedAt": "2026-12-23",
-      "announce": "2026-12-30",
-      "areas": [
-        "전국"
-      ],
-      "category": "기타",
-      "deadline": "2026-12-29",
-      "id": "gbe-sns-satisfaction",
-      "minutes": null,
-      "org": "경상북도교육청",
-      "prize": "맘스터치·교촌치킨·프레드피자·설빙·청년다방·투썸플레이스 기프티콘",
-      "region": "전국 (SNS 이용자)",
-      "sourceNote": "공식 SNS 이벤트 안내 보도 확인 (네이버폼 설문+팔로우+응원 댓글, 온라인 완결)",
-      "title": "경북교육청 SNS 만족도 조사 이벤트",
-      "url": null,
-      "winners": null
-    },
-    {
       "addedAt": "2026-12-24",
       "announce": null,
       "areas": [
@@ -377,24 +341,6 @@
       "title": "커리어넷 보안 O/X 퀴즈",
       "url": null,
       "winners": 100
-    },
-    {
-      "addedAt": "2026-12-25",
-      "announce": "2026-12-30",
-      "areas": [
-        "전국"
-      ],
-      "category": "상품권",
-      "deadline": "2026-12-29",
-      "id": "kiat-quiz-dec",
-      "minutes": null,
-      "org": "한국산업기술진흥원(KIAT)",
-      "prize": "신세계 상품권 5만원권 3명·배스킨라빈스 쿼터 10명·배달의민족 상품권 1만원권 20명",
-      "region": "전국",
-      "sourceNote": "공식 이벤트 안내 (2차 출처 확인, 온라인 퀴즈)",
-      "title": "KIAT 퀴즈 이벤트",
-      "url": null,
-      "winners": 33
     },
     {
       "addedAt": "2026-12-25",
@@ -776,24 +722,6 @@
     },
     {
       "addedAt": "2026-12-29",
-      "announce": "2026-12-30",
-      "areas": [
-        "전국"
-      ],
-      "category": "커피",
-      "deadline": "2026-12-29",
-      "id": "koem-edu-center-satisfaction",
-      "minutes": 6,
-      "org": "해양환경공단",
-      "prize": "커피 쿠폰 90명·우수 의견 케이크 쿠폰 10명",
-      "region": "전국 (교육센터 이용자·미이용자 응답 가능)",
-      "sourceNote": "공식 네이버폼 설문 안내 (2차 출처 다수 일치, 온라인 설문)",
-      "title": "국가해양환경 온라인 교육센터 이용만족도 및 교육과정 설문조사",
-      "url": null,
-      "winners": 100
-    },
-    {
-      "addedAt": "2026-12-29",
       "announce": null,
       "areas": [
         "전국"
@@ -917,7 +845,187 @@
       "title": "웹진 2026 Vol.442 겨울호 — 독립 타임라인을 맞혀라!",
       "url": null,
       "winners": 10
+    },
+    {
+      "addedAt": "2026-12-30",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "포인트",
+      "deadline": "2026-12-30",
+      "id": "kocca-sns-satisfaction",
+      "minutes": 5,
+      "org": "한국콘텐츠진흥원(KOCCA)",
+      "prize": "네이버페이 포인트 1만원권",
+      "region": "전국",
+      "sourceNote": "공식 네이버폼 설문 안내 (2차 출처 다수 일치, 온라인 설문)",
+      "title": "2026년 SNS 이용 만족도 및 정책사업 체감도 조사",
+      "url": null,
+      "winners": 250
+    },
+    {
+      "addedAt": "2026-12-30",
+      "announce": "2026-12-31",
+      "areas": [
+        "전국"
+      ],
+      "category": "포인트",
+      "deadline": "2026-12-30",
+      "id": "national-cohesion-webzine-quiz-dec",
+      "minutes": null,
+      "org": "국민통합위원회",
+      "prize": "네이버포인트 1만원 교환권 50명·편의점 모바일 5천원 상품권 100명",
+      "region": "전국",
+      "sourceNote": "공식 웹진 퀴즈 안내 (2차 출처 다수 일치, 구글폼 온라인 퀴즈)",
+      "title": "웹진 《마음을 잇다》 12월호 퀴즈 이벤트",
+      "url": null,
+      "winners": 150
+    },
+    {
+      "addedAt": "2026-12-30",
+      "announce": "2027-01-04",
+      "areas": [
+        "전국"
+      ],
+      "category": "기타",
+      "deadline": "2026-12-30",
+      "id": "mofa-sns-satisfaction",
+      "minutes": null,
+      "org": "외교부",
+      "prize": "애플워치 SE 3 40mm 1명·올리브영 5만원권 25명·네이버페이 1만원권 30명",
+      "region": "전국 (SNS 이용자)",
+      "sourceNote": "공식 인스타그램 안내 (2차 출처 다수 일치, 온라인 설문)",
+      "title": "2026 SNS 콘텐츠 만족도 조사",
+      "url": "https://www.instagram.com/p/DhPXjVJEhRi/",
+      "winners": 56
+    },
+    {
+      "addedAt": "2026-12-30",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "포인트",
+      "deadline": "2026-12-31",
+      "id": "hangeul-hanbak-dec-quiz",
+      "minutes": null,
+      "org": "국립한글박물관",
+      "prize": "네이버페이 포인트 5,000원권",
+      "region": "전국",
+      "sourceNote": "국립한글박물관 웹진 공식 행사 안내 (2차 출처 다수 일치, 온라인 퀴즈·당첨자 개별 연락)",
+      "title": "‘한박웃음’ 2026년 12월호 참여 행사 — 소식지 읽고, 정답 맞히기",
+      "url": null,
+      "winners": 20
+    },
+    {
+      "addedAt": "2026-12-30",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-31",
+      "id": "hangeul-hanbak-dec-matching",
+      "minutes": null,
+      "org": "국립한글박물관",
+      "prize": "메가MGC커피 모바일 금액권 3,000원권",
+      "region": "전국",
+      "sourceNote": "국립한글박물관 웹진 공식 행사 안내 (2차 출처 다수 일치, 온라인 짝맞추기·당첨자 개별 연락)",
+      "title": "‘한박웃음’ 2026년 12월호 참여 행사 — 뒤집어라, 이달의 장면",
+      "url": "https://www.hangeul.go.kr/webzine/202612/sub3_2.html",
+      "winners": 20
+    },
+    {
+      "addedAt": "2026-12-30",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2026-12-31",
+      "id": "kocca-global-game-trend-satisfaction",
+      "minutes": 5,
+      "org": "한국콘텐츠진흥원(KOCCA)",
+      "prize": "배달의민족 2만원권 20명·KOCCA LED 키캡 키링 10명",
+      "region": "전국",
+      "sourceNote": "공식 만족도 조사 안내 (2차 출처 다수 일치, 온라인 설문)",
+      "title": "글로벌 게임산업 트렌드 Vol.79 만족도 조사",
+      "url": null,
+      "winners": 30
+    },
+    {
+      "addedAt": "2026-12-30",
+      "announce": null,
+      "areas": [
+        "강원"
+      ],
+      "category": "기타",
+      "deadline": "2026-12-31",
+      "id": "gangwon-police-policy-survey",
+      "minutes": null,
+      "org": "강원경찰청",
+      "prize": "소정의 사은품 (핸드드립 커피 세트·핸드크림 세트 등)",
+      "region": "강원도민",
+      "sourceNote": "강원경찰청 발표 언론 보도 다수 확인 (누리집·SNS 온라인 설문)",
+      "title": "2027년 치안정책 설문조사",
+      "url": null,
+      "winners": null
+    },
+    {
+      "addedAt": "2026-12-30",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "기타",
+      "deadline": "2027-01-03",
+      "id": "klid-initial-quiz-jan",
+      "minutes": 4,
+      "org": "한국지역정보개발원",
+      "prize": "도미노피자 기프티콘",
+      "region": "전국",
+      "sourceNote": "공식 웹진 퀴즈 안내 (2차 출처 다수 일치, 구글폼 온라인 퀴즈)",
+      "title": "초성퀴즈 풀고 경품 받자 (지역정보화 152호)",
+      "url": null,
+      "winners": 6
+    },
+    {
+      "addedAt": "2026-12-30",
+      "announce": "2027-01-12",
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2027-01-04",
+      "id": "ipet-youtube-quiz-jan",
+      "minutes": null,
+      "org": "농림식품기술기획평가원",
+      "prize": "스타벅스 5,000원 쿠폰",
+      "region": "전국",
+      "sourceNote": "공식 유튜브 영상 설명 직접 확인 (구독·댓글 캡처 온라인 제출)",
+      "title": "‘이 기술을 팔겠습니다!’ 1회 공개 기념 퀴즈 이벤트",
+      "url": "https://www.youtube.com/watch?v=UdejkEhuFl4",
+      "winners": 80
+    },
+    {
+      "addedAt": "2026-12-30",
+      "announce": null,
+      "areas": [
+        "인천"
+      ],
+      "category": "커피",
+      "deadline": "2027-01-30",
+      "id": "incheon-council-newsletter-event",
+      "minutes": null,
+      "org": "인천광역시의회",
+      "prize": "커피 기프티콘",
+      "region": "인천 시민",
+      "sourceNote": "정부24 지자체 소식 공식 안내 직접 확인 (온라인 참여)",
+      "title": "「인천의정소식」 제166호 이벤트 (독자 만족도 조사 등)",
+      "url": "https://www.gov.kr/portal/locgovNews/4914195?hideurl=N",
+      "winners": 20
     }
   ],
-  "updatedAt": "2026-12-29"
+  "updatedAt": "2026-12-30"
 }
