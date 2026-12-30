@@ -220,42 +220,6 @@
       "addedAt": "2026-12-22",
       "announce": null,
       "areas": [
-        "전국"
-      ],
-      "category": "포인트",
-      "deadline": "2026-12-30",
-      "id": "gov24-improvement-survey",
-      "minutes": null,
-      "org": "행정안전부 (정부24)",
-      "prize": "네이버페이 10,000원",
-      "region": "전국",
-      "sourceNote": "공식 인스타그램 안내 (2차 출처 다수 일치, 온라인 의견 제출)",
-      "title": "정부24 개선 의견 이벤트",
-      "url": "https://www.instagram.com/p/DgyfBMrTKid/",
-      "winners": 400
-    },
-    {
-      "addedAt": "2026-12-22",
-      "announce": null,
-      "areas": [
-        "전국"
-      ],
-      "category": "포인트",
-      "deadline": "2026-12-30",
-      "id": "democracy-museum-sns-satisfaction",
-      "minutes": null,
-      "org": "민주화운동기념관",
-      "prize": "네이버페이 포인트 5,000원",
-      "region": "전국 (SNS 이용자)",
-      "sourceNote": "공식 인스타그램 안내 (2차 출처 다수 일치, 온라인 설문)",
-      "title": "SNS 이용 및 만족도 조사 이벤트",
-      "url": "https://www.instagram.com/p/Dg_RBCwmZrz/",
-      "winners": 50
-    },
-    {
-      "addedAt": "2026-12-22",
-      "announce": null,
-      "areas": [
         "경기"
       ],
       "category": "커피",
@@ -853,60 +817,6 @@
         "전국"
       ],
       "category": "포인트",
-      "deadline": "2026-12-30",
-      "id": "kocca-sns-satisfaction",
-      "minutes": 5,
-      "org": "한국콘텐츠진흥원(KOCCA)",
-      "prize": "네이버페이 포인트 1만원권",
-      "region": "전국",
-      "sourceNote": "공식 네이버폼 설문 안내 (2차 출처 다수 일치, 온라인 설문)",
-      "title": "2026년 SNS 이용 만족도 및 정책사업 체감도 조사",
-      "url": null,
-      "winners": 250
-    },
-    {
-      "addedAt": "2026-12-30",
-      "announce": "2026-12-31",
-      "areas": [
-        "전국"
-      ],
-      "category": "포인트",
-      "deadline": "2026-12-30",
-      "id": "national-cohesion-webzine-quiz-dec",
-      "minutes": null,
-      "org": "국민통합위원회",
-      "prize": "네이버포인트 1만원 교환권 50명·편의점 모바일 5천원 상품권 100명",
-      "region": "전국",
-      "sourceNote": "공식 웹진 퀴즈 안내 (2차 출처 다수 일치, 구글폼 온라인 퀴즈)",
-      "title": "웹진 《마음을 잇다》 12월호 퀴즈 이벤트",
-      "url": null,
-      "winners": 150
-    },
-    {
-      "addedAt": "2026-12-30",
-      "announce": "2027-01-04",
-      "areas": [
-        "전국"
-      ],
-      "category": "기타",
-      "deadline": "2026-12-30",
-      "id": "mofa-sns-satisfaction",
-      "minutes": null,
-      "org": "외교부",
-      "prize": "애플워치 SE 3 40mm 1명·올리브영 5만원권 25명·네이버페이 1만원권 30명",
-      "region": "전국 (SNS 이용자)",
-      "sourceNote": "공식 인스타그램 안내 (2차 출처 다수 일치, 온라인 설문)",
-      "title": "2026 SNS 콘텐츠 만족도 조사",
-      "url": "https://www.instagram.com/p/DhPXjVJEhRi/",
-      "winners": 56
-    },
-    {
-      "addedAt": "2026-12-30",
-      "announce": null,
-      "areas": [
-        "전국"
-      ],
-      "category": "포인트",
       "deadline": "2026-12-31",
       "id": "hangeul-hanbak-dec-quiz",
       "minutes": null,
@@ -1025,7 +935,169 @@
       "title": "「인천의정소식」 제166호 이벤트 (독자 만족도 조사 등)",
       "url": "https://www.gov.kr/portal/locgovNews/4914195?hideurl=N",
       "winners": 20
+    },
+    {
+      "addedAt": "2026-12-31",
+      "announce": "2027-01-08",
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2026-12-31",
+      "id": "gunsan-sns-satisfaction",
+      "minutes": null,
+      "org": "군산시",
+      "prize": "CJ상품권 1만원권",
+      "region": "전국",
+      "sourceNote": "공식 인스타그램 안내 (2차 출처 다수 일치, 온라인 설문)",
+      "title": "2026 군산시 공식 홍보채널 만족도 조사 이벤트",
+      "url": "https://www.instagram.com/p/DhMTSQNpAyP/",
+      "winners": 100
+    },
+    {
+      "addedAt": "2026-12-31",
+      "announce": "2027-01-06",
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2026-12-31",
+      "id": "national-aviation-museum-homepage-open",
+      "minutes": null,
+      "org": "국립항공박물관",
+      "prize": "투썸플레이스 아메리카노 기프티콘",
+      "region": "전국",
+      "sourceNote": "공식 이벤트 페이지 안내 (2차 출처 다수 일치, 홈페이지 온라인 댓글)",
+      "title": "홈페이지 오픈 기념 응원의 한마디 댓글 이벤트",
+      "url": "https://www.aviation.or.kr/kor/51/event",
+      "winners": 100
+    },
+    {
+      "addedAt": "2026-12-31",
+      "announce": null,
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2027-01-03",
+      "id": "daegu-weekly-quiz-385",
+      "minutes": null,
+      "org": "대구광역시",
+      "prize": "모바일 상품권 5,000원 상당",
+      "region": "전국 (대한민국 국민 누구나)",
+      "sourceNote": "공식 퀴즈 안내 (2차 출처 다수 일치, 홈페이지 온라인 퀴즈)",
+      "title": "금주의 퀴즈 제385회",
+      "url": null,
+      "winners": 10
+    },
+    {
+      "addedAt": "2026-12-31",
+      "announce": "2027-01-06",
+      "areas": [
+        "전국"
+      ],
+      "category": "커피",
+      "deadline": "2027-01-03",
+      "id": "gimhae-airport-destination-quiz",
+      "minutes": null,
+      "org": "김해국제공항",
+      "prize": "스타벅스 베이글+아메리카노 기프티콘",
+      "region": "전국 (SNS 이용자)",
+      "sourceNote": "공식 인스타그램 안내 (2차 출처 다수 일치, 팔로우+정답 댓글 온라인 참여)",
+      "title": "취항지 퀴즈 이벤트",
+      "url": "https://www.instagram.com/p/DhCfg-IvQjZ/",
+      "winners": 5
+    },
+    {
+      "addedAt": "2026-12-31",
+      "announce": "2027-01-07",
+      "areas": [
+        "전국"
+      ],
+      "category": "기타",
+      "deadline": "2027-01-04",
+      "id": "visitbusan-winter-prescription",
+      "minutes": null,
+      "org": "부산관광공사 (비짓부산)",
+      "prize": "부산 온기 꾸러미 (부기 파우치·때타월·핸드타월·핸드메이드 비누·미니 문어 괄사)",
+      "region": "전국",
+      "sourceNote": "공식 이벤트 안내 (2차 출처 다수 일치, 네이버폼 온라인 참여)",
+      "title": "올 겨울, 나에게 필요한 부산처방은?",
+      "url": null,
+      "winners": 150
+    },
+    {
+      "addedAt": "2026-12-31",
+      "announce": "2027-01-29",
+      "areas": [
+        "전국"
+      ],
+      "category": "기타",
+      "deadline": "2027-01-08",
+      "id": "mohw-nosmoking-plus",
+      "minutes": null,
+      "org": "보건복지부·한국건강증진개발원",
+      "prize": "LG 스탠바이미 2 1명·CGV 2인 패키지 10명·GS25 모바일 상품권 30명",
+      "region": "전국",
+      "sourceNote": "보건복지부 공식 안내 직접 확인 (금연캠페인 누리집 온라인 테스트)",
+      "title": "나만의 금연구독 PLUS 찾기 이벤트",
+      "url": "https://www.mohw.go.kr/gallery.es?act=view&bid=0015&list_no=380703&mid=a10314000000",
+      "winners": 41
+    },
+    {
+      "addedAt": "2026-12-31",
+      "announce": null,
+      "areas": [
+        "부산"
+      ],
+      "category": "상품권",
+      "deadline": "2027-01-10",
+      "id": "busan-gangseo-newsletter-quiz-dec",
+      "minutes": null,
+      "org": "부산광역시 강서구",
+      "prize": "모바일 상품권 2만원권",
+      "region": "부산 (강서구보 독자)",
+      "sourceNote": "공식 퀴즈 안내 (2차 출처 다수 일치, 온라인 퀴즈)",
+      "title": "강서구보 2026년 12월호 퀴즈 이벤트",
+      "url": null,
+      "winners": 10
+    },
+    {
+      "addedAt": "2026-12-31",
+      "announce": "2027-02-01",
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2027-01-24",
+      "id": "ebsi-admission-prediction-satisfaction",
+      "minutes": null,
+      "org": "EBS (EBSi)",
+      "prize": "배달의민족 상품권 3만원권 2명·올리브영 모바일 상품권 1만원권 5명·네이버페이 포인트 쿠폰 3천원권 30명",
+      "region": "전국 (EBSi 회원)",
+      "sourceNote": "공식 설문 안내 (2차 출처 확인, 로그인 후 온라인 설문)",
+      "title": "2027학년도 수시 합격예측 & 모의지원 만족도 조사",
+      "url": null,
+      "winners": 37
+    },
+    {
+      "addedAt": "2026-12-31",
+      "announce": "2027-03-15",
+      "areas": [
+        "전국"
+      ],
+      "category": "상품권",
+      "deadline": "2027-02-26",
+      "id": "nibr-biowebzine-winter-emoji-quiz",
+      "minutes": null,
+      "org": "국립생물자원관",
+      "prize": "컬쳐랜드 전국편의점금액권 2만원권",
+      "region": "전국",
+      "sourceNote": "공식 인스타그램 안내 (2차 출처 다수 일치, 웹진 온라인 퀴즈)",
+      "title": "2026 생물지기 겨울호 이모지 퀴즈",
+      "url": "https://www.instagram.com/p/Dg9mknqiaHE/",
+      "winners": 15
     }
   ],
-  "updatedAt": "2026-12-30"
+  "updatedAt": "2026-12-31"
 }
